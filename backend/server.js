@@ -7,9 +7,10 @@ db.exec(`
 CREATE TABLE IF NOT EXISTS users(id INTEGER PRIMARY KEY,email TEXT UNIQUE,pass TEXT,name TEXT);
 CREATE TABLE IF NOT EXISTS profiles(user_id INTEGER PRIMARY KEY,exam TEXT,target_year INT,exam_date TEXT,level TEXT,hours REAL,preferred_time TEXT,subjects TEXT,weak_topics TEXT,completed_topics TEXT);
 CREATE TABLE IF NOT EXISTS topics(id INTEGER PRIMARY KEY,subject TEXT,name TEXT,UNIQUE(subject,name));
-CREATE TABLE IF NOT EXISTS tasks(id INTEGER PRIMARY KEY,user_id INT,date TEXT,topic_id INT,kind TEXT,minutes INT,priority TEXT,status TEXT DEFAULT 'not_started',started_at TEXT,completed_at TEXT,actual_minutes INT,reason TEXT);
+CREATE TABLE IF NOT EXISTS tasks(id INTEGER PRIMARY KEY,user_id INT,date TEXT,topic_id INT,kind TEXT,minutes INT,priority TEXT,status TEXT DEFAULT 'not_started',started_at TEXT,completed_at TEXT,actual_minutes INT,reason TEXT,custom INTEGER DEFAULT 0);
 CREATE TABLE IF NOT EXISTS attempts(id INTEGER PRIMARY KEY,user_id INT,topic_id INT,correct INT,total INT,source TEXT,at TEXT);
 CREATE INDEX IF NOT EXISTS i_tasks ON tasks(user_id,date);CREATE INDEX IF NOT EXISTS i_att ON attempts(user_id,topic_id);`);
+try{db.exec('ALTER TABLE tasks ADD COLUMN custom INTEGER DEFAULT 0')}catch{} // older databases
 // Older databases: rename subjects so they match the main-subject list (progress and history are kept)
 {const RN={'Science & Technology':'General Science','Environment':'Environment and Ecology'};
  for(const[o,n]of Object.entries(RN))db.prepare('UPDATE OR IGNORE topics SET subject=? WHERE subject=?').run(n,o);
@@ -59,14 +60,14 @@ function stats(uid){return db.prepare(`SELECT t.id,t.subject,t.name,
  .map(r=>({...r,accuracy:r.n?Math.round(100*r.c/r.n):null,days:r.last_studied?Math.floor((Date.now()-new Date(r.last_studied))/864e5):null}))}
 
 // Adaptive plan: missed tasks are marked 'missed' (history kept); topics are re-ranked by weakness + time since studied.
-function generate(uid,date){const p=getProfile(uid);if(!p)throw new Error('Set up your profile first');
+function generate(uid,date,subjects){const p=getProfile(uid);if(!p)throw new Error('Set up your profile first');
  db.prepare("UPDATE tasks SET status='missed' WHERE user_id=? AND date<? AND status IN('not_started','in_progress')").run(uid,today());
- db.prepare("DELETE FROM tasks WHERE user_id=? AND date=? AND status='not_started'").run(uid,date);
+ db.prepare("DELETE FROM tasks WHERE user_id=? AND date=? AND status='not_started' AND COALESCE(custom,0)=0").run(uid,date);
  const kept=db.prepare('SELECT * FROM tasks WHERE user_id=? AND date=?').all(uid,date);
  let left=Math.round(p.hours*60)-kept.reduce((a,t)=>a+t.minutes,0);const add=db.prepare('INSERT INTO tasks(user_id,date,topic_id,kind,minutes,priority,reason) VALUES(?,?,?,?,?,?,?)');
  if(!kept.some(t=>t.kind==='current_affairs')&&left>=30){add.run(uid,date,null,'current_affairs',30,'Medium','Daily current-affairs reading');left-=30}
- const inPlan=new Set(kept.map(t=>t.topic_id));
- const ranked=stats(uid).filter(t=>!inPlan.has(t.id)).map(t=>{const studied=t.done>0||p.completed_topics.includes(t.name);
+ const inPlan=new Set(kept.map(t=>t.topic_id)),want=Array.isArray(subjects)&&subjects.length?new Set(subjects):null;
+ const ranked=stats(uid).filter(t=>!inPlan.has(t.id)&&(!want||want.has(t.subject))).map(t=>{const studied=t.done>0||p.completed_topics.includes(t.name);
   let sc=(t.accuracy!==null&&t.n>=5)?(1-t.accuracy/100)*2:0.5;
   sc+=t.days===null?(studied?0.2:1):Math.min(t.days/7,2);
   if(p.weak_topics.includes(t.name))sc+=0.5;if(p.subjects.includes(t.subject))sc+=0.3;if(t.days===0&&date===today())sc-=1;
@@ -80,7 +81,7 @@ function generate(uid,date){const p=getProfile(uid);if(!p)throw new Error('Set u
  if(n>0){const slot=Math.min(60,Math.floor(left/n/5)*5),extra=Math.max(0,Math.min(left-slot*n,60-slot));
   firsts.slice(0,n).forEach((r,i)=>add.run(uid,date,r.t.id,r.rev?'revision':'study',slot+(i===0?extra:0),r.sc>2?'High':r.sc>1?'Medium':'Low',r.why))}}
 const tasksFor=(uid,date)=>db.prepare("SELECT k.*,t.subject,t.name topic FROM tasks k LEFT JOIN topics t ON t.id=k.topic_id WHERE k.user_id=? AND k.date=? ORDER BY k.id").all(uid,date);
-app.post('/api/study-plan',auth,(q,s)=>{const d=(q.body&&q.body.date)||today();try{generate(q.uid,d);s.json({tasks:tasksFor(q.uid,d)})}catch(e){s.status(400).json({error:e.message})}});
+app.post('/api/study-plan',auth,(q,s)=>{const d=(q.body&&q.body.date)||today();try{generate(q.uid,d,(q.body||{}).subjects);s.json({tasks:tasksFor(q.uid,d)})}catch(e){s.status(400).json({error:e.message})}});
 app.get('/api/study-plan',auth,(q,s)=>{const d=q.query.date||today();s.json({date:d,tasks:tasksFor(q.uid,d)})});
 app.get('/api/week',auth,(q,s)=>{const from=new Date(Date.now()-6*864e5).toISOString().slice(0,10);
  const r=db.prepare("SELECT COUNT(*) planned,SUM(status='completed') completed,SUM(minutes) planned_min,SUM(COALESCE(actual_minutes,0)) actual_min,SUM(kind='revision' AND status='completed') revisions,SUM(kind='current_affairs' AND status='completed') ca FROM tasks WHERE user_id=? AND date>=?").get(q.uid,from);s.json(r)});
@@ -93,6 +94,21 @@ app.put('/api/study-task/:id',auth,(q,s)=>{const t=db.prepare('SELECT * FROM tas
  s.json({task:db.prepare('SELECT * FROM tasks WHERE id=?').get(t.id)})});
 app.post('/api/task/:id/reschedule',auth,(q,s)=>{const d=new Date(Date.now()+864e5).toISOString().slice(0,10);
  const r=db.prepare("UPDATE tasks SET date=?,status='not_started' WHERE id=? AND user_id=? AND status!='completed'").run(d,q.params.id,q.uid);s.json({moved:r.changes,date:d})});
+
+// Edit, add and remove study slots (current affairs stays fixed). Edited/added slots are kept when you re-plan.
+const okMin=m=>Number.isInteger(m)&&m>=5&&m<=240,topicOk=id=>Number.isInteger(id)&&!!db.prepare('SELECT 1 FROM topics WHERE id=?').get(id);
+const ownTask=(q,s)=>{const t=db.prepare('SELECT * FROM tasks WHERE id=? AND user_id=?').get(q.params.id,q.uid);
+ if(!t)s.status(404).json({error:'Task not found'});else if(t.kind==='current_affairs')s.status(400).json({error:'Current affairs stays the same'});
+ else if(t.status==='completed')s.status(400).json({error:'Completed tasks are kept in your history'});else return t};
+app.put('/api/task/:id',auth,(q,s)=>{const t=ownTask(q,s);if(!t)return;const b=q.body||{},m=b.minutes===undefined?t.minutes:Number(b.minutes),tid=b.topic_id===undefined?t.topic_id:Number(b.topic_id);
+ if(!okMin(m)||!topicOk(tid))return s.status(400).json({error:'Choose a topic and 5-240 minutes'});
+ db.prepare("UPDATE tasks SET minutes=?,topic_id=?,kind=?,custom=1,reason='Edited by you' WHERE id=?").run(m,tid,tid!==t.topic_id?'study':t.kind,t.id);
+ s.json({task:db.prepare('SELECT * FROM tasks WHERE id=?').get(t.id)})});
+app.delete('/api/task/:id',auth,(q,s)=>{const t=ownTask(q,s);if(!t)return;db.prepare('DELETE FROM tasks WHERE id=?').run(t.id);s.json({ok:true})});
+app.post('/api/task',auth,(q,s)=>{const b=q.body||{},m=Number(b.minutes),tid=Number(b.topic_id),d=/^\d{4}-\d{2}-\d{2}$/.test(b.date||'')?b.date:today();
+ if(!okMin(m)||!topicOk(tid))return s.status(400).json({error:'Choose a topic and 5-240 minutes'});
+ const id=db.prepare("INSERT INTO tasks(user_id,date,topic_id,kind,minutes,priority,reason,custom) VALUES(?,?,?,'study',?,'Medium','Added by you',1)").run(q.uid,d,tid,m).lastInsertRowid;
+ s.json({task:db.prepare('SELECT * FROM tasks WHERE id=?').get(id)})});
 
 app.post('/api/practice',auth,(q,s)=>{const{topic_id,correct,total}=q.body||{},c=+correct,n=+total;
  if(!db.prepare('SELECT 1 FROM topics WHERE id=?').get(topic_id)||!Number.isInteger(c)||!Number.isInteger(n)||n<1||c<0||c>n)return s.status(400).json({error:'Enter a topic and valid correct/total counts'});
