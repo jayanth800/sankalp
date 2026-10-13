@@ -80,21 +80,44 @@ function Home({ go, profile }) {
     <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}><Btn t="Continue Study Plan" onPress={() => go('Plan')} /><Btn t="Syllabus" onPress={() => go('Syllabus')} /><Btn t="Revision" onPress={() => go('Insights')} /><Btn t="Today's Current Affairs" onPress={() => go('News')} /></View></View>;
 }
 
-function Plan({ go }) {
-  const c = useC(), [tasks, setTasks] = useState(null), [e, setE] = useState('');
+function Editor({ task, topics, onClose, onSave, onDelete }) {
+  const c = useC(), subs = [...new Set(topics.map(t => t.subject))], cur = task && topics.find(t => t.id === task.topic_id);
+  const [sub, setSub] = useState(cur ? cur.subject : subs[0]), [tid, setTid] = useState(cur ? cur.id : null), [min, setMin] = useState(task ? task.minutes : 30);
+  return <Modal transparent animationType="slide" onRequestClose={onClose}>
+    <View style={{ flex: 1, backgroundColor: 'rgba(0,0,0,0.5)', justifyContent: 'flex-end' }}>
+      <ScrollView style={{ maxHeight: '88%', backgroundColor: c.bg, borderTopLeftRadius: 24, borderTopRightRadius: 24 }} contentContainerStyle={{ padding: 18 }}>
+        <H t={task ? 'Edit this study slot' : 'Add to today'} />
+        <P dim t="Subject" /><Chips list={subs.map(x => [x, x])} sel={k => sub === k} onTap={k => { setSub(k); setTid(null); }} />
+        <P dim t="Topic" /><Chips list={topics.filter(t => t.subject === sub).map(t => [String(t.id), t.name])} sel={k => String(tid) === k} onTap={k => setTid(+k)} />
+        <P dim t="Time" />
+        <View style={{ flexDirection: 'row', alignItems: 'center' }}><Btn small t="-5" onPress={() => setMin(Math.max(5, min - 5))} /><Text style={{ color: c.text, fontSize: 18, fontWeight: '700', marginHorizontal: 12 }}>{min} min</Text><Btn small t="+5" onPress={() => setMin(Math.min(240, min + 5))} /></View>
+        <Chips list={[15, 20, 30, 45, 60, 90].map(x => [String(x), x + ' min'])} sel={k => String(min) === k} onTap={k => setMin(+k)} />
+        {!tid && <P dim t="Pick a topic to save." />}
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: 10 }}><Btn t="Save" onPress={() => tid && onSave({ topic_id: tid, minutes: min })} /><Btn kind="ghost" t="Cancel" onPress={onClose} />{task && <Btn kind="ghost" t="Remove" onPress={onDelete} />}</View>
+      </ScrollView></View></Modal>;
+}
+
+function Plan({ go, topics }) {
+  const c = useC(), subjects = [...new Set(topics.map(t => t.subject))];
+  const [tasks, setTasks] = useState(null), [e, setE] = useState(''), [pick, setPick] = useState(subjects), [ed, setEd] = useState(null);
   const load = useCallback(() => api('/study-plan').then(j => setTasks(j.tasks)).catch(x => setE(x.message)), []);
   useEffect(() => { load(); }, [load]);
-  const gen = async () => { try { setE(''); const j = await api('/study-plan', 'POST', {}); setTasks(j.tasks); } catch (x) { setE(x.message); } };
+  const gen = async () => { if (!pick.length) { setE('Pick at least one subject for today'); return; } try { setE(''); const j = await api('/study-plan', 'POST', { subjects: pick }); setTasks(j.tasks); } catch (x) { setE(x.message); } };
   const upd = async (id, status) => { try { await api('/study-task/' + id, 'PUT', { status }); load(); } catch (x) { setE(x.message); } };
   const resched = async id => { try { await api(`/task/${id}/reschedule`, 'POST', {}); load(); } catch (x) { setE(x.message); } };
+  const saveEd = async p => { try { setE(''); if (ed.task) await api('/task/' + ed.task.id, 'PUT', p); else await api('/task', 'POST', p); setEd(null); load(); } catch (x) { setE(x.message); } };
+  const delEd = async () => { try { await api('/task/' + ed.task.id, 'DELETE'); setEd(null); load(); } catch (x) { setE(x.message); } };
   const icon = { completed: '✅', in_progress: '▶️', skipped: '⏭️', not_started: '⚪', missed: '❗' };
   const groups = [['📚 Main subjects', t => t.kind === 'study'], ['🔁 Revision', t => t.kind === 'revision'], ['📰 Current affairs', t => t.kind === 'current_affairs']];
   const done = tasks ? tasks.filter(t => t.status === 'completed').length : 0;
   return <View><H t="Today's Sankalp" />
     {tasks && tasks.length > 0 && <><P dim t={`${done} of ${tasks.length} done · ${tasks.reduce((a, t) => a + t.minutes, 0)} min planned`} /><Bar pct={100 * done / tasks.length} color="#3E9B6E" /></>}
-    <Btn t={tasks && tasks.length ? 'Re-plan today (keeps completed work)' : 'Generate today\'s plan'} onPress={gen} /><Err e={e} />
+    <P dim t="Subjects for today: tap to choose, then plan" />
+    <Chips list={subjects.map(x => [x, x])} sel={k => pick.includes(k)} onTap={k => setPick(pick.includes(k) ? pick.filter(x => x !== k) : [...pick, k])} />
+    <Btn t={tasks && tasks.length ? 'Re-plan today (keeps completed and edited slots)' : 'Generate today\'s plan'} onPress={gen} />
+    <Btn small kind="ghost" t="+ Add a subject or topic" onPress={() => setEd({ task: null })} /><Err e={e} />
     {!tasks ? <ActivityIndicator /> : tasks.length === 0 ? <P dim t="No plan yet. Tap generate and I will build today's plan around your goals 🌱" /> :
-      groups.map(([title, f]) => { const list = tasks.filter(f); return list.length ? <View key={title}><H t={title === '📚 Main subjects' ? `${title} · ${list.length}` : title} />{list.map(t => <Card key={t.id} accent={t.kind === 'current_affairs' ? '#E0A030' : (SUBJ[t.subject] || c.pri)}>
+      groups.map(([title, f]) => { const list = tasks.filter(f); return list.length ? <View key={title}><H t={title} />{list.map(t => <Card key={t.id} accent={t.kind === 'current_affairs' ? '#E0A030' : (SUBJ[t.subject] || c.pri)}>
         <P t={`${icon[t.status] || '⚪'} ${t.topic ? `${t.subject} — ${t.topic}` : 'Current Affairs'}`} />
         <P dim t={`${t.minutes} min · ${t.priority} priority · ${t.status.replace('_', ' ')}${t.actual_minutes ? ` · ${t.actual_minutes} min actual` : ''}`} />
         {t.reason ? <P dim t={t.reason} /> : null}
@@ -102,8 +125,11 @@ function Plan({ go }) {
           {t.kind === 'current_affairs' && <Btn small t="Read now" onPress={() => go('News')} />}
           {t.status === 'not_started' && <Btn small t="Start" onPress={() => upd(t.id, 'in_progress')} />}
           {t.status === 'in_progress' && <Btn small t="Pause" onPress={() => upd(t.id, 'not_started')} />}
-          <Btn small t="Complete" onPress={() => upd(t.id, 'completed')} /><Btn small kind="ghost" t="Skip" onPress={() => upd(t.id, 'skipped')} /><Btn small kind="ghost" t="Tomorrow" onPress={() => resched(t.id)} /></View>}
-      </Card>)}</View> : null; })}</View>;
+          <Btn small t="Complete" onPress={() => upd(t.id, 'completed')} />
+          {t.kind !== 'current_affairs' && <Btn small kind="ghost" t="Edit" onPress={() => setEd({ task: t })} />}
+          <Btn small kind="ghost" t="Skip" onPress={() => upd(t.id, 'skipped')} /><Btn small kind="ghost" t="Tomorrow" onPress={() => resched(t.id)} /></View>}
+      </Card>)}</View> : null; })}
+    {ed && <Editor task={ed.task} topics={topics} onClose={() => setEd(null)} onSave={saveEd} onDelete={delEd} />}</View>;
 }
 
 function Insights() {
@@ -138,10 +164,10 @@ function Notes() {
   const [cls, setCls] = useState('6');
   const books = NCERT_BOOKS[cls], subjects = [...new Set(books.map(b => b.subject))];
   return <View><H t="NCERT textbooks" />
-    <P dim t="Social Science: Classes 6-12 · Science: Classes 8-10 · Mathematics: Classes 9-10" />
+    <P dim t="Social Science: Classes 6-12 · Mathematics and Science: Classes 8-10" />
     <Chips list={Object.keys(NCERT_BOOKS).map(k => [k, 'Class ' + k])} sel={k => cls === k} onTap={setCls} />
     {subjects.map(sub => <Card key={sub} accent={SUBJ[sub]}><H t={sub} />
-      {books.filter(b => b.subject === sub).map(b => <View key={b.code} style={{ marginBottom: 8 }}><P t={b.title} /><P dim t={BOOK_URL(b.code)} />
+      {books.filter(b => b.subject === sub).map(b => <View key={b.code} style={{ marginBottom: 8 }}><P t={b.title} /><P dim t={b.old ? '2015 edition (older books)' : 'Latest edition'} />
         <Btn small t="Open book" onPress={() => Linking.openURL(BOOK_URL(b.code))} /></View>)}</Card>)}
     <Card><P dim t="Books open on Philoid, a third-party reader. It is not the official NCERT website." />
       <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}><Btn small kind="ghost" t={`All Class ${cls} books`} onPress={() => Linking.openURL(CLASS_URL(cls))} /><Btn small kind="ghost" t="Official NCERT site" onPress={() => Linking.openURL(NCERT_URL)} /></View></Card>
@@ -161,7 +187,7 @@ function News() {
     <Err e={e} />{busy && <ActivityIndicator />}
     {d && <P dim t={`Retrieved ${new Date(d.retrieved_at).toLocaleString()}`} />}
     {d && !busy && d.articles.length === 0 && <P dim t="No articles found for this filter. Try This week or This month." />}
-    {d && d.articles.map((a, i) => <Card key={i}><P t={a.headline} /><P dim t={`${a.source}${a.published_at ? ' · ' + new Date(a.published_at).toLocaleDateString() : ''}`} /><Btn small kind="ghost" t="Open source" onPress={() => Linking.openURL(a.url)} /></Card>)}</View>;
+    {d && d.articles.map((a, i) => <Card key={i}><P t={a.headline} />{a.summary ? <P dim t={a.summary} /> : null}<P dim t={`${a.source}${a.published_at ? ' · ' + new Date(a.published_at).toLocaleDateString() : ''}`} /><Btn small kind="ghost" t="Open source" onPress={() => Linking.openURL(a.url)} /></Card>)}</View>;
 }
 
 function Chat({ onClose }) {
@@ -195,7 +221,7 @@ export default function App() {
   if (!authed) return wrap(<Auth onDone={boot} />);
   if (!profile || edit) return wrap(<Setup topics={topics} existing={profile} onDone={async () => { setProfile((await api('/profile')).profile); setEdit(false); }} />);
   const tabs = ['Home', 'Plan', 'Syllabus', 'Notes', 'Insights', 'News'];
-  const Screen = { Home: <Home go={setTab} profile={profile} />, Plan: <Plan go={setTab} />, Syllabus: <Syllabus />, Notes: <Notes />, Insights: <Insights />, News: <News /> }[tab];
+  const Screen = { Home: <Home go={setTab} profile={profile} />, Plan: <Plan go={setTab} topics={topics} />, Syllabus: <Syllabus />, Notes: <Notes />, Insights: <Insights />, News: <News /> }[tab];
   return wrap(<View style={{ flex: 1 }}>
     <ScrollView key={tab} contentContainerStyle={{ padding: 16, paddingTop: 40 }}>{Screen}
       {tab === 'Home' && <><Btn kind="ghost" t="Edit profile" onPress={() => setEdit(true)} /><Btn kind="ghost" t="Log out" onPress={async () => { token = null; await AsyncStorage.removeItem('tok'); setAuthed(false); }} /></>}</ScrollView>
