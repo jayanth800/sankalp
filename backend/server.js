@@ -150,27 +150,50 @@ app.post('/api/chat',auth,async(q,s)=>{const b=q.body||{},m=String(b.message||''
   s.json({reply:j.answer,sources:(j.sources||[]).map(x=>({title:x.title||x.name,url:x.url,published:x.publishedDate})),retrieved_at:j.retrievedAt,conversation_id:j.conversation_id,disagreement:j.disagreement,live:!!j.requiresRetrieval})}
  catch{s.status(502).json({error:'Chatbot is unavailable right now'})}});
 
-const dec=x=>x.replace(/<!\[CDATA\[|\]\]>/g,'').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,'&').trim();
+const dec=x=>x.replace(/<!\[CDATA\[|\]\]>/g,'').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&nbsp;/g,' ').replace(/&#(\d+);/g,(m,n)=>String.fromCharCode(+n)).replace(/&amp;/g,'&').trim();
 const tag=(x,t)=>{const m=x.match(new RegExp('<'+t+'[^>]*>([\\s\\S]*?)</'+t+'>'));return m?dec(m[1]):''};
-function parseRss(xml){const seen=new Set();return[...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m=>{const x=m[1],src=tag(x,'source');let title=tag(x,'title');
- if(src&&title.endsWith(' - '+src))title=title.slice(0,-(src.length+3));const d=new Date(tag(x,'pubDate'));
- return{headline:title,source:src||'Google News',url:tag(x,'link'),published_at:isNaN(d)?null:d.toISOString()}})
+const strip=x=>x.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim();
+function parseRss(xml,srcName){const seen=new Set();return[...xml.matchAll(/<item[ >][\s\S]*?<\/item>/g)].map(m=>{const x=m[0],src=tag(x,'source')||tag(x,'News:Source')||srcName||'';let title=strip(tag(x,'title'));
+ if(src&&title.endsWith(' - '+src))title=title.slice(0,-(src.length+3));const d=new Date(tag(x,'pubDate'));let sum=strip(tag(x,'description'));
+ if(sum.length<25||sum.toLowerCase().startsWith(title.toLowerCase().slice(0,40)))sum='';
+ return{headline:title,summary:sum.length>240?sum.slice(0,237)+'...':sum,source:src||'News',url:tag(x,'link'),published_at:isNaN(d)?null:d.toISOString()}})
  .filter(a=>a.headline&&a.url&&!seen.has(a.headline)&&seen.add(a.headline)).sort((a,b)=>(b.published_at||'').localeCompare(a.published_at||''))}
 const CA={india:{all:'India government OR policy OR economy OR "Supreme Court" OR Parliament',polity:'India Parliament OR "Supreme Court" OR Constitution OR "Election Commission"',
  economy:'India economy OR RBI OR GDP OR inflation OR budget',science:'ISRO OR DRDO OR "India space" OR "India science technology"',environment:'India environment OR climate OR wildlife OR biodiversity OR pollution',
  defence:'India defence OR army OR navy OR "air force"',schemes:'India "government scheme" OR yojana OR "Union Cabinet approves"',pib:'site:pib.gov.in'},
  international:{all:'India foreign policy OR summit OR "United Nations" OR bilateral OR G20 OR BRICS',economy:'global economy OR IMF OR "World Bank" OR WTO OR trade',
  environment:'climate summit OR COP OR "UN environment" OR biodiversity',science:'space OR NASA OR "artificial intelligence" OR "science breakthrough" world',conflict:'geopolitics OR conflict OR sanctions OR "peace talks"'}};
+// Publisher RSS feeds (The Hindu feed addresses checked; BBC and Al Jazeera are their standard public feeds) plus Google/Bing News searches.
+// If one source blocks the server, the others still answer.
+const TH='https://www.thehindu.com/',BBC='https://feeds.bbci.co.uk/news/',AJ='https://www.aljazeera.com/xml/rss/all.xml';
+const NAT=[['The Hindu',TH+'news/national/feeder/default.rss']];
+const FEEDS={india:{all:NAT,polity:NAT,defence:NAT,schemes:NAT,economy:[['The Hindu',TH+'business/feeder/default.rss'],['The Hindu',TH+'business/Economy/feeder/default.rss']],
+ science:[['The Hindu',TH+'sci-tech/science/feeder/default.rss'],['The Hindu',TH+'sci-tech/technology/feeder/default.rss']],environment:[['The Hindu',TH+'sci-tech/energy-and-environment/feeder/default.rss']]},
+ international:{all:[['BBC News',BBC+'world/rss.xml'],['Al Jazeera',AJ],['The Hindu',TH+'news/international/feeder/default.rss']],economy:[['BBC News',BBC+'business/rss.xml']],
+ environment:[['BBC News',BBC+'science_and_environment/rss.xml']],science:[['BBC News',BBC+'science_and_environment/rss.xml'],['BBC News',BBC+'technology/rss.xml']],conflict:[['BBC News',BBC+'world/rss.xml'],['Al Jazeera',AJ]]}};
+const KW={polity:/parliament|supreme court|high court|constitution|election|lok sabha|rajya sabha|governor|bill|amendment|judiciary|minister|cabinet/i,defence:/defen[cs]e|army|navy|air force|military|missile|drdo|border|troops/i,
+ schemes:/scheme|yojana|mission|cabinet|subsidy|welfare|programme|launch/i,conflict:/war|conflict|sanction|ceasefire|military|attack|peace|troops|strike|missile/i};
+function sourcesFor(scope,cat){const q=CA[scope][cat],loc=scope==='india'?'hl=en-IN&gl=IN&ceid=IN:en':'hl=en-US&gl=US&ceid=US:en',mkt=scope==='india'?'en-IN':'en-US';
+ if(process.env.NEWS_RSS_BASE)return[{name:'Google News',url:process.env.NEWS_RSS_BASE+'?q='+encodeURIComponent(q)}]; // test mode: one mock source
+ const pub=((FEEDS[scope]||{})[cat]||[]).map(([name,url])=>({name,url,kw:KW[cat]}));
+ return[...pub,{name:'Google News',url:'https://news.google.com/rss/search?q='+encodeURIComponent(q+' when:30d')+'&'+loc},{name:'Bing News',url:'https://www.bing.com/news/search?q='+encodeURIComponent(q)+'&format=rss&mkt='+mkt}]}
+async function getFeed(src){const r=await fetch(src.url,{headers:{'User-Agent':'Mozilla/5.0 (compatible; SankalpApp/1.0)',Accept:'application/rss+xml, application/xml, text/xml, */*'},signal:AbortSignal.timeout(9000)});
+ if(!r.ok)throw new Error('HTTP '+r.status);let items=parseRss(await r.text(),src.name);if(src.kw)items=items.filter(a=>src.kw.test(a.headline+' '+a.summary));return items}
 const newsCache=new Map();
-// Current affairs come from Google News RSS (no API key). Each article shows headline, source, date, link and retrieval time.
-app.get('/api/current-affairs',auth,async(q,s)=>{
- const scope=q.query.scope==='international'?'international':'india',qs=CA[scope][q.query.category]||CA[scope].all,w=['1d','7d','30d'].includes(q.query.window)?q.query.window:'7d';
- const key=scope+qs+w,hit=newsCache.get(key);if(hit&&Date.now()-hit.t<6e5)return s.json(hit.d);
- const loc=scope==='india'?'hl=en-IN&gl=IN&ceid=IN:en':'hl=en-US&gl=US&ceid=US:en';
- const url=(process.env.NEWS_RSS_BASE||'https://news.google.com/rss/search')+'?q='+encodeURIComponent(qs+' when:'+w)+'&'+loc;
- try{const r=await fetch(url,{headers:{'User-Agent':'Mozilla/5.0 SankalpApp'},signal:AbortSignal.timeout(15000)});if(!r.ok)throw 0;
-  const at=new Date().toISOString(),d={retrieved_at:at,articles:parseRss(await r.text()).slice(0,25).map(a=>({...a,retrieved_at:at}))};
-  newsCache.set(key,{t:Date.now(),d});s.json(d)}catch{s.status(502).json({error:'Current information could not be retrieved right now'})}});
+async function loadNews(scope,cat){const hit=newsCache.get(scope+cat);if(hit&&Date.now()-hit.t<6e5)return hit.items;
+ const srcs=sourcesFor(scope,cat),res=await Promise.allSettled(srcs.map(getFeed));
+ res.forEach((r,i)=>{if(r.status==='rejected')console.error('news source failed:',srcs[i].name,srcs[i].url.slice(0,90),String((r.reason&&r.reason.message)||r.reason))});
+ if(!res.some(r=>r.status==='fulfilled'))return null;
+ const seen=new Set(),items=res.flatMap(r=>r.status==='fulfilled'?r.value:[]).filter(a=>{const k=a.headline.toLowerCase();return!seen.has(k)&&seen.add(k)}).sort((a,b)=>(b.published_at||'').localeCompare(a.published_at||''));
+ newsCache.set(scope+cat,{t:Date.now(),items});return items}
+app.get('/api/current-affairs',auth,async(q,s)=>{const scope=q.query.scope==='international'?'international':'india',cat=CA[scope][q.query.category]?q.query.category:'all',w={'1d':1,'7d':7,'30d':30}[q.query.window]||7;
+ try{const items=await loadNews(scope,cat);if(!items)throw 0;const cut=Date.now()-w*864e5,at=new Date().toISOString();
+  s.json({retrieved_at:at,articles:items.filter(a=>!a.published_at||new Date(a.published_at)>=cut).slice(0,25).map(a=>({...a,retrieved_at:at}))})}
+ catch{s.status(502).json({error:'Current information could not be retrieved right now'})}});
+// Diagnostic page: shows which news sources answer from the server (public feed addresses only, no secrets)
+app.get('/api/news-debug',async(q,s)=>{const out=[];for(const scope of['india','international']){const srcs=sourcesFor(scope,'all'),res=await Promise.allSettled(srcs.map(getFeed));
+ srcs.forEach((x,i)=>out.push({scope,source:x.name,url:x.url.slice(0,110),ok:res[i].status==='fulfilled',items:res[i].status==='fulfilled'?res[i].value.length:0,error:res[i].status==='rejected'?String((res[i].reason&&res[i].reason.message)||res[i].reason):undefined}))}
+ s.json({checked_at:new Date().toISOString(),results:out})});
 
 app.use((e,q,s,n)=>s.status(500).json({error:'Something went wrong'}));
 if(require.main===module)app.listen(process.env.PORT||4000,'0.0.0.0',()=>console.log('SANKALP backend on port '+(process.env.PORT||4000)));
