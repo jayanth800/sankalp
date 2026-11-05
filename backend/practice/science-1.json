@@ -1,0 +1,596 @@
+{
+ "id": "science-1",
+ "subject": "General Science",
+ "title": "General Science: Physics, Chemistry, Biology and Space (Set 1)",
+ "description": "Practice questions written for Sankalp from the UPSC syllabus. They are not UPSC previous-year questions.",
+ "questions": [
+  {
+   "topic": "Physics",
+   "text": "The SI unit of force is the:",
+   "opts": [
+    "Watt",
+    "Newton",
+    "Pascal",
+    "Joule"
+   ],
+   "answer": "B",
+   "explanation": "One newton is the force that gives a mass of 1 kg an acceleration of 1 metre per second squared."
+  },
+  {
+   "topic": "Physics",
+   "text": "The SI unit of electric current is the:",
+   "opts": [
+    "Volt",
+    "Ohm",
+    "Ampere",
+    "Coulomb"
+   ],
+   "answer": "C",
+   "explanation": "The volt measures potential difference and the ohm measures resistance."
+  },
+  {
+   "topic": "Physics",
+   "text": "The SI unit of pressure is the:",
+   "opts": [
+    "Hertz",
+    "Newton",
+    "Pascal",
+    "Joule"
+   ],
+   "answer": "C",
+   "explanation": "One pascal is one newton per square metre."
+  },
+  {
+   "topic": "Physics",
+   "text": "Energy is measured in:",
+   "opts": [
+    "Pascals",
+    "Joules",
+    "Watts",
+    "Newtons"
+   ],
+   "answer": "B",
+   "explanation": "Power is measured in watts."
+  },
+  {
+   "topic": "Physics",
+   "text": "Sound cannot travel through:",
+   "opts": [
+    "Water",
+    "Air",
+    "A vacuum",
+    "Steel"
+   ],
+   "answer": "C",
+   "explanation": "Sound needs a material medium to travel."
+  },
+  {
+   "topic": "Physics",
+   "text": "Consider the following statements: 1. Sound travels faster in solids than in gases. 2. Light needs a material medium to travel. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "Light can travel through a vacuum."
+  },
+  {
+   "topic": "Physics",
+   "text": "A light year is a unit of:",
+   "opts": [
+    "Distance",
+    "Speed",
+    "Brightness",
+    "Time"
+   ],
+   "answer": "A",
+   "explanation": "It is the distance that light travels in one year."
+  },
+  {
+   "topic": "Physics",
+   "text": "The splitting of white light into its colours by a prism is called:",
+   "opts": [
+    "Dispersion",
+    "Reflection",
+    "Polarisation",
+    "Diffraction"
+   ],
+   "answer": "A",
+   "explanation": "A rainbow is formed by the dispersion of sunlight in raindrops."
+  },
+  {
+   "topic": "Physics",
+   "text": "Which mirror is used by dentists to see a magnified image of the teeth?",
+   "opts": [
+    "Convex mirror",
+    "Plane mirror",
+    "Cylindrical mirror",
+    "Concave mirror"
+   ],
+   "answer": "D",
+   "explanation": "A concave mirror gives a magnified, erect image when the object is close to it."
+  },
+  {
+   "topic": "Physics",
+   "text": "Optical fibres work on the principle of:",
+   "opts": [
+    "Interference",
+    "Total internal reflection",
+    "Diffraction",
+    "Refraction only"
+   ],
+   "answer": "B",
+   "explanation": "Light is trapped inside the fibre by repeated total internal reflection."
+  },
+  {
+   "topic": "Physics",
+   "text": "According to Ohm's law, at constant temperature the current through a conductor is proportional to the:",
+   "opts": [
+    "Mass of the conductor",
+    "Potential difference across it",
+    "Square of its resistance",
+    "Length of the wire alone"
+   ],
+   "answer": "B",
+   "explanation": "The law is written V = IR."
+  },
+  {
+   "topic": "Physics",
+   "text": "A transformer works on the principle of:",
+   "opts": [
+    "The photoelectric effect",
+    "Radioactivity",
+    "Total internal reflection",
+    "Mutual induction"
+   ],
+   "answer": "D",
+   "explanation": "It changes the voltage of an alternating current."
+  },
+  {
+   "topic": "Physics",
+   "text": "The energy of the Sun is produced by nuclear:",
+   "opts": [
+    "Fusion",
+    "Fission",
+    "Decay",
+    "Combustion"
+   ],
+   "answer": "A",
+   "explanation": "Hydrogen nuclei fuse to form helium."
+  },
+  {
+   "topic": "Physics",
+   "text": "The acceleration due to gravity near the Earth's surface is approximately:",
+   "opts": [
+    "1.6 metres per second squared",
+    "3.7 metres per second squared",
+    "9.8 metres per second squared",
+    "98 metres per second squared"
+   ],
+   "answer": "C",
+   "explanation": "The Moon's value is about 1.6 and Mars's about 3.7."
+  },
+  {
+   "topic": "Physics",
+   "text": "X-rays were discovered by:",
+   "opts": [
+    "Marie Curie",
+    "Wilhelm Roentgen",
+    "Henri Becquerel",
+    "J. J. Thomson"
+   ],
+   "answer": "B",
+   "explanation": "Becquerel discovered radioactivity and Thomson the electron."
+  },
+  {
+   "topic": "Physics",
+   "text": "Heat from the Sun reaches the Earth through space by:",
+   "opts": [
+    "Radiation",
+    "Convection",
+    "Evaporation",
+    "Conduction"
+   ],
+   "answer": "A",
+   "explanation": "Conduction and convection need a material medium."
+  },
+  {
+   "topic": "Chemistry",
+   "text": "The chemical formula of common salt is:",
+   "opts": [
+    "KCl",
+    "NaOH",
+    "NaCl",
+    "CaCO3"
+   ],
+   "answer": "C",
+   "explanation": "It is sodium chloride."
+  },
+  {
+   "topic": "Chemistry",
+   "text": "A solution with a pH less than 7 is:",
+   "opts": [
+    "Acidic",
+    "Saline",
+    "Neutral",
+    "Basic"
+   ],
+   "answer": "A",
+   "explanation": "A pH of 7 is neutral and above 7 is basic."
+  },
+  {
+   "topic": "Chemistry",
+   "text": "The sour taste of lemon is due to:",
+   "opts": [
+    "Citric acid",
+    "Acetic acid",
+    "Tartaric acid",
+    "Lactic acid"
+   ],
+   "answer": "A",
+   "explanation": "Vinegar contains acetic acid and curd contains lactic acid."
+  },
+  {
+   "topic": "Chemistry",
+   "text": "Baking soda is chemically:",
+   "opts": [
+    "Sodium carbonate",
+    "Calcium carbonate",
+    "Sodium hydroxide",
+    "Sodium hydrogen carbonate"
+   ],
+   "answer": "D",
+   "explanation": "It is also called sodium bicarbonate."
+  },
+  {
+   "topic": "Chemistry",
+   "text": "The gas that makes up the largest share of the Earth's atmosphere is:",
+   "opts": [
+    "Argon",
+    "Nitrogen",
+    "Oxygen",
+    "Carbon dioxide"
+   ],
+   "answer": "B",
+   "explanation": "Nitrogen is about 78 per cent of dry air."
+  },
+  {
+   "topic": "Chemistry",
+   "text": "Rusting of iron needs:",
+   "opts": [
+    "Both oxygen and water",
+    "Only water",
+    "Only oxygen",
+    "Only nitrogen"
+   ],
+   "answer": "A",
+   "explanation": "Rusting is a slow oxidation of iron."
+  },
+  {
+   "topic": "Chemistry",
+   "text": "The atomic number of an element is equal to the number of:",
+   "opts": [
+    "Neutrons in its nucleus",
+    "Electrons in its outer shell",
+    "Protons plus neutrons",
+    "Protons in its nucleus"
+   ],
+   "answer": "D",
+   "explanation": "Protons plus neutrons give the mass number."
+  },
+  {
+   "topic": "Chemistry",
+   "text": "Consider the following statements: 1. Isotopes of an element have the same number of protons. 2. Isotopes of an element have the same number of neutrons. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "Isotopes differ in the number of neutrons."
+  },
+  {
+   "topic": "Chemistry",
+   "text": "Diamond and graphite are different forms of:",
+   "opts": [
+    "Carbon",
+    "Phosphorus",
+    "Silicon",
+    "Sulphur"
+   ],
+   "answer": "A",
+   "explanation": "Different forms of the same element are called allotropes."
+  },
+  {
+   "topic": "Chemistry",
+   "text": "Brass is an alloy of:",
+   "opts": [
+    "Aluminium and magnesium",
+    "Copper and tin",
+    "Copper and zinc",
+    "Iron and carbon"
+   ],
+   "answer": "C",
+   "explanation": "Bronze is an alloy of copper and tin."
+  },
+  {
+   "topic": "Chemistry",
+   "text": "The only metal that is liquid at room temperature is:",
+   "opts": [
+    "Zinc",
+    "Sodium",
+    "Mercury",
+    "Lead"
+   ],
+   "answer": "C",
+   "explanation": "Bromine is a non-metal that is also liquid at room temperature."
+  },
+  {
+   "topic": "Chemistry",
+   "text": "Dry ice is solid:",
+   "opts": [
+    "Ammonia",
+    "Carbon dioxide",
+    "Nitrogen",
+    "Water"
+   ],
+   "answer": "B",
+   "explanation": "It changes directly from solid to gas, which is called sublimation."
+  },
+  {
+   "topic": "Chemistry",
+   "text": "The gas commonly used in fire extinguishers is:",
+   "opts": [
+    "Methane",
+    "Carbon dioxide",
+    "Chlorine",
+    "Hydrogen"
+   ],
+   "answer": "B",
+   "explanation": "Carbon dioxide does not support burning."
+  },
+  {
+   "topic": "Biology",
+   "text": "The powerhouse of the cell is the:",
+   "opts": [
+    "Nucleus",
+    "Mitochondrion",
+    "Golgi body",
+    "Ribosome"
+   ],
+   "answer": "B",
+   "explanation": "Mitochondria release energy through cellular respiration."
+  },
+  {
+   "topic": "Biology",
+   "text": "The double helix structure of DNA was proposed by:",
+   "opts": [
+    "Pasteur and Koch",
+    "Mendel and Darwin",
+    "Lamarck and Hooke",
+    "Watson and Crick"
+   ],
+   "answer": "D",
+   "explanation": "They proposed it in 1953."
+  },
+  {
+   "topic": "Biology",
+   "text": "Photosynthesis takes place mainly in the:",
+   "opts": [
+    "Mitochondria",
+    "Ribosomes",
+    "Chloroplasts",
+    "Vacuoles"
+   ],
+   "answer": "C",
+   "explanation": "Chloroplasts contain the green pigment chlorophyll."
+  },
+  {
+   "topic": "Biology",
+   "text": "Consider the following statements: 1. Photosynthesis takes place in the chloroplasts of plant cells. 2. Chlorophyll absorbs mostly green light. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "Chlorophyll absorbs mainly red and blue light and reflects green light, which is why leaves look green."
+  },
+  {
+   "topic": "Biology",
+   "text": "Deficiency of Vitamin C causes:",
+   "opts": [
+    "Beriberi",
+    "Night blindness",
+    "Scurvy",
+    "Rickets"
+   ],
+   "answer": "C",
+   "explanation": "Vitamin D deficiency causes rickets, vitamin B1 beriberi and vitamin A night blindness."
+  },
+  {
+   "topic": "Biology",
+   "text": "The hormone insulin, which controls the blood sugar level, is secreted by the:",
+   "opts": [
+    "Liver",
+    "Pancreas",
+    "Adrenal gland",
+    "Thyroid"
+   ],
+   "answer": "B",
+   "explanation": "Lack of insulin causes diabetes."
+  },
+  {
+   "topic": "Biology",
+   "text": "Malaria is caused by:",
+   "opts": [
+    "A protozoan (Plasmodium) spread by the female Anopheles mosquito",
+    "A bacterium spread by contaminated water",
+    "A virus spread by the Aedes mosquito",
+    "A fungus spread by air"
+   ],
+   "answer": "A",
+   "explanation": "Dengue is a viral disease spread by the Aedes mosquito."
+  },
+  {
+   "topic": "Biology",
+   "text": "The first vaccine, which was for smallpox, was developed by:",
+   "opts": [
+    "Robert Koch",
+    "Edward Jenner",
+    "Alexander Fleming",
+    "Louis Pasteur"
+   ],
+   "answer": "B",
+   "explanation": "Smallpox has since been eradicated."
+  },
+  {
+   "topic": "Biology",
+   "text": "Penicillin was discovered by:",
+   "opts": [
+    "Joseph Lister",
+    "Alexander Fleming",
+    "Edward Jenner",
+    "Louis Pasteur"
+   ],
+   "answer": "B",
+   "explanation": "It was the first widely used antibiotic."
+  },
+  {
+   "topic": "Biology",
+   "text": "The human body normally has how many chromosomes in each body cell?",
+   "opts": [
+    "48",
+    "44",
+    "23",
+    "46"
+   ],
+   "answer": "D",
+   "explanation": "They are arranged in 23 pairs."
+  },
+  {
+   "topic": "Biology",
+   "text": "The largest organ of the human body is the:",
+   "opts": [
+    "Small intestine",
+    "Liver",
+    "Lungs",
+    "Skin"
+   ],
+   "answer": "D",
+   "explanation": "The liver is the largest internal organ."
+  },
+  {
+   "topic": "Biology",
+   "text": "AIDS is caused by:",
+   "opts": [
+    "Mycobacterium tuberculosis",
+    "Hepatitis B virus",
+    "Human Immunodeficiency Virus (HIV)",
+    "Plasmodium"
+   ],
+   "answer": "C",
+   "explanation": "HIV attacks the immune system."
+  },
+  {
+   "topic": "Biology",
+   "text": "The pituitary gland is called the master gland because it:",
+   "opts": [
+    "Produces insulin",
+    "Filters the blood",
+    "Digests proteins",
+    "Controls the activity of several other endocrine glands"
+   ],
+   "answer": "D",
+   "explanation": "It lies at the base of the brain."
+  },
+  {
+   "topic": "Biology",
+   "text": "The universal blood donor group is:",
+   "opts": [
+    "O negative",
+    "A positive",
+    "AB positive",
+    "B negative"
+   ],
+   "answer": "A",
+   "explanation": "AB positive is the universal recipient."
+  },
+  {
+   "topic": "Space and Technology",
+   "text": "India's first satellite, launched in 1975, was:",
+   "opts": [
+    "INSAT-1A",
+    "Rohini",
+    "Aryabhata",
+    "Bhaskara"
+   ],
+   "answer": "C",
+   "explanation": "It was named after the ancient astronomer."
+  },
+  {
+   "topic": "Space and Technology",
+   "text": "Indian satellites are launched from the Satish Dhawan Space Centre at:",
+   "opts": [
+    "Sriharikota",
+    "Hassan",
+    "Bengaluru",
+    "Thumba"
+   ],
+   "answer": "A",
+   "explanation": "Sriharikota is an island off the coast of Andhra Pradesh."
+  },
+  {
+   "topic": "Space and Technology",
+   "text": "India's Mars Orbiter Mission (Mangalyaan) entered the orbit of Mars in:",
+   "opts": [
+    "2019",
+    "2012",
+    "2008",
+    "2014"
+   ],
+   "answer": "D",
+   "explanation": "India became the first country to reach Mars orbit on its first attempt."
+  },
+  {
+   "topic": "Space and Technology",
+   "text": "India's regional satellite navigation system is called:",
+   "opts": [
+    "GLONASS",
+    "Galileo",
+    "GPS",
+    "NavIC"
+   ],
+   "answer": "D",
+   "explanation": "GPS is American, GLONASS is Russian and Galileo is European."
+  },
+  {
+   "topic": "Space and Technology",
+   "text": "The father of the Indian space programme is:",
+   "opts": [
+    "Homi Bhabha",
+    "C. V. Raman",
+    "A. P. J. Abdul Kalam",
+    "Vikram Sarabhai"
+   ],
+   "answer": "D",
+   "explanation": "Homi Bhabha is regarded as the father of India's nuclear programme."
+  },
+  {
+   "topic": "Space and Technology",
+   "text": "The World Wide Web was invented by:",
+   "opts": [
+    "Tim Berners-Lee",
+    "Steve Jobs",
+    "Bill Gates",
+    "Vint Cerf"
+   ],
+   "answer": "A",
+   "explanation": "He invented it at CERN in 1989."
+  }
+ ]
+}

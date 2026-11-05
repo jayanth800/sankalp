@@ -1,0 +1,512 @@
+{
+ "id": "polity-1",
+ "subject": "Polity",
+ "title": "Polity: Constitution and Governance (Set 1)",
+ "description": "Practice questions written for Sankalp from the UPSC syllabus. They are not UPSC previous-year questions.",
+ "questions": [
+  {
+   "topic": "Constitution making",
+   "text": "Who was the Chairman of the Drafting Committee of the Constituent Assembly?",
+   "opts": [
+    "Dr Rajendra Prasad",
+    "Sardar Vallabhbhai Patel",
+    "Jawaharlal Nehru",
+    "Dr B. R. Ambedkar"
+   ],
+   "answer": "D",
+   "explanation": "Dr Rajendra Prasad was the President of the Constituent Assembly; Dr Ambedkar chaired the Drafting Committee."
+  },
+  {
+   "topic": "Constitution making",
+   "text": "The Constitution of India was adopted by the Constituent Assembly on:",
+   "opts": [
+    "26 November 1949",
+    "9 December 1946",
+    "26 January 1950",
+    "15 August 1947"
+   ],
+   "answer": "A",
+   "explanation": "It was adopted on 26 November 1949 and came into force on 26 January 1950."
+  },
+  {
+   "topic": "Preamble",
+   "text": "The ideals of Liberty, Equality and Fraternity in the Preamble were inspired by the:",
+   "opts": [
+    "American War of Independence",
+    "French Revolution",
+    "Russian Revolution",
+    "Glorious Revolution of England"
+   ],
+   "answer": "B",
+   "explanation": "The triad of liberty, equality and fraternity comes from the French Revolution."
+  },
+  {
+   "topic": "Preamble",
+   "text": "Which of the following words were added to the Preamble by the 42nd Constitutional Amendment Act, 1976?",
+   "opts": [
+    "Sovereign and Democratic",
+    "Socialist, Secular and Integrity",
+    "Justice and Liberty",
+    "Republic and Fraternity"
+   ],
+   "answer": "B",
+   "explanation": "The 42nd Amendment added the words Socialist, Secular and Integrity."
+  },
+  {
+   "topic": "Fundamental Rights",
+   "text": "Untouchability is abolished by which Article of the Constitution?",
+   "opts": [
+    "Article 15",
+    "Article 16",
+    "Article 17",
+    "Article 18"
+   ],
+   "answer": "C",
+   "explanation": "Article 17 abolishes untouchability and forbids its practice in any form."
+  },
+  {
+   "topic": "Fundamental Rights",
+   "text": "Dr Ambedkar described which Article as the heart and soul of the Constitution?",
+   "opts": [
+    "Article 21",
+    "Article 14",
+    "Article 19",
+    "Article 32"
+   ],
+   "answer": "D",
+   "explanation": "Article 32 gives the right to move the Supreme Court for the enforcement of Fundamental Rights."
+  },
+  {
+   "topic": "Fundamental Rights",
+   "text": "The Right to Education for children aged 6 to 14 years became a Fundamental Right through the:",
+   "opts": [
+    "44th Amendment Act, 1978",
+    "42nd Amendment Act, 1976",
+    "86th Amendment Act, 2002",
+    "73rd Amendment Act, 1992"
+   ],
+   "answer": "C",
+   "explanation": "The 86th Amendment inserted Article 21A."
+  },
+  {
+   "topic": "Fundamental Rights",
+   "text": "Which right was removed from the list of Fundamental Rights by the 44th Amendment Act, 1978?",
+   "opts": [
+    "Right to Property",
+    "Right to Equality",
+    "Right to Constitutional Remedies",
+    "Right to Freedom of Religion"
+   ],
+   "answer": "A",
+   "explanation": "It became a legal right under Article 300A."
+  },
+  {
+   "topic": "Fundamental Rights",
+   "text": "Which writ is issued to produce a detained person before the court?",
+   "opts": [
+    "Quo warranto",
+    "Mandamus",
+    "Habeas corpus",
+    "Certiorari"
+   ],
+   "answer": "C",
+   "explanation": "Habeas corpus means you may have the body, and it protects personal liberty."
+  },
+  {
+   "topic": "Fundamental Rights",
+   "text": "The writ of Quo warranto is issued to:",
+   "opts": [
+    "Enquire by what authority a person holds a public office",
+    "Command a public official to perform a duty",
+    "Quash an order of a lower court",
+    "Produce a detained person before the court"
+   ],
+   "answer": "A",
+   "explanation": "Quo warranto prevents illegal usurpation of a public office."
+  },
+  {
+   "topic": "DPSP and Duties",
+   "text": "The Directive Principles of State Policy are contained in:",
+   "opts": [
+    "Part II of the Constitution",
+    "Part IV of the Constitution",
+    "Part III of the Constitution",
+    "Part V of the Constitution"
+   ],
+   "answer": "B",
+   "explanation": "Part IV (Articles 36 to 51) contains the Directive Principles."
+  },
+  {
+   "topic": "DPSP and Duties",
+   "text": "The idea of Directive Principles of State Policy was borrowed from the Constitution of:",
+   "opts": [
+    "The United States",
+    "The United Kingdom",
+    "Ireland",
+    "Canada"
+   ],
+   "answer": "C",
+   "explanation": "The Irish Constitution inspired the Directive Principles."
+  },
+  {
+   "topic": "DPSP and Duties",
+   "text": "Fundamental Duties were added to the Constitution on the recommendation of the:",
+   "opts": [
+    "Balwant Rai Mehta Committee",
+    "Ashok Mehta Committee",
+    "Sarkaria Commission",
+    "Swaran Singh Committee"
+   ],
+   "answer": "D",
+   "explanation": "They were added by the 42nd Amendment in 1976 as Article 51A."
+  },
+  {
+   "topic": "DPSP and Duties",
+   "text": "Consider the following statements: 1. Fundamental Rights are enforceable by courts. 2. Directive Principles of State Policy are enforceable by courts. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "Fundamental Rights are justiciable; Directive Principles are not enforceable by courts."
+  },
+  {
+   "topic": "Union Executive",
+   "text": "The President of India is elected by an electoral college consisting of:",
+   "opts": [
+    "Members of the Lok Sabha only",
+    "Elected members of both Houses of Parliament and of the State Legislative Assemblies",
+    "All members of Parliament only",
+    "Members of both Houses of Parliament and of the State Legislative Councils"
+   ],
+   "answer": "B",
+   "explanation": "Nominated members and members of Legislative Councils do not vote. The Assemblies of Delhi and Puducherry are also included."
+  },
+  {
+   "topic": "Union Executive",
+   "text": "The minimum age for election as President of India is:",
+   "opts": [
+    "40 years",
+    "25 years",
+    "30 years",
+    "35 years"
+   ],
+   "answer": "D",
+   "explanation": "A person must be a citizen of India and at least 35 years old."
+  },
+  {
+   "topic": "Union Executive",
+   "text": "The Vice-President of India is the ex-officio Chairman of the:",
+   "opts": [
+    "Lok Sabha",
+    "Public Accounts Committee",
+    "Rajya Sabha",
+    "Inter-State Council"
+   ],
+   "answer": "C",
+   "explanation": "The Vice-President presides over the Rajya Sabha."
+  },
+  {
+   "topic": "Union Executive",
+   "text": "The Prime Minister of India is appointed by the:",
+   "opts": [
+    "Chief Justice of India",
+    "Vice-President",
+    "President",
+    "Speaker of the Lok Sabha"
+   ],
+   "answer": "C",
+   "explanation": "The President appoints the Prime Minister and, on the PM's advice, the other ministers."
+  },
+  {
+   "topic": "Union Executive",
+   "text": "Consider the following statements: 1. The Vice-President is elected by an electoral college consisting of the members of both Houses of Parliament. 2. The Vice-President can be removed by a resolution of the Rajya Sabha passed by a majority of all the then members and agreed to by the Lok Sabha. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "Both statements are correct under Articles 66 and 67."
+  },
+  {
+   "topic": "Parliament",
+   "text": "The Council of Ministers is collectively responsible to the:",
+   "opts": [
+    "President",
+    "Rajya Sabha",
+    "Supreme Court",
+    "Lok Sabha"
+   ],
+   "answer": "D",
+   "explanation": "Article 75(3) makes the Council of Ministers collectively responsible to the Lok Sabha."
+  },
+  {
+   "topic": "Parliament",
+   "text": "The normal term of the Lok Sabha is:",
+   "opts": [
+    "6 years",
+    "5 years",
+    "7 years",
+    "4 years"
+   ],
+   "answer": "B",
+   "explanation": "It can be extended during a National Emergency, while the Rajya Sabha is not subject to dissolution."
+  },
+  {
+   "topic": "Parliament",
+   "text": "The maximum strength of the Rajya Sabha provided in the Constitution is:",
+   "opts": [
+    "300",
+    "250",
+    "275",
+    "238"
+   ],
+   "answer": "B",
+   "explanation": "Of these, 238 represent States and Union Territories and 12 are nominated."
+  },
+  {
+   "topic": "Parliament",
+   "text": "Consider the following statements: 1. The Rajya Sabha is a permanent House and is not subject to dissolution. 2. One-third of its members retire every second year. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "Both statements are correct."
+  },
+  {
+   "topic": "Parliament",
+   "text": "A Money Bill can be introduced only in the:",
+   "opts": [
+    "Rajya Sabha",
+    "A joint sitting of both Houses",
+    "Lok Sabha",
+    "Either House of Parliament"
+   ],
+   "answer": "C",
+   "explanation": "The Rajya Sabha can only make recommendations on a Money Bill."
+  },
+  {
+   "topic": "Parliament",
+   "text": "A joint sitting of both Houses of Parliament is presided over by the:",
+   "opts": [
+    "Speaker of the Lok Sabha",
+    "Prime Minister",
+    "President",
+    "Vice-President"
+   ],
+   "answer": "A",
+   "explanation": "Article 108 provides for the joint sitting, presided over by the Speaker."
+  },
+  {
+   "topic": "Parliament",
+   "text": "The Tenth Schedule of the Constitution deals with:",
+   "opts": [
+    "Panchayati Raj institutions",
+    "Disqualification on grounds of defection",
+    "Languages recognised by the Constitution",
+    "The Union and State lists of powers"
+   ],
+   "answer": "B",
+   "explanation": "The Tenth Schedule (anti-defection law) was added by the 52nd Amendment in 1985."
+  },
+  {
+   "topic": "Parliament",
+   "text": "Consider the following statements: 1. A Money Bill can be introduced in either House of Parliament. 2. The Rajya Sabha can only make recommendations on a Money Bill. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "B",
+   "explanation": "A Money Bill is introduced only in the Lok Sabha; the Rajya Sabha can only recommend changes."
+  },
+  {
+   "topic": "Judiciary",
+   "text": "Judges of the Supreme Court of India retire at the age of:",
+   "opts": [
+    "60 years",
+    "62 years",
+    "65 years",
+    "70 years"
+   ],
+   "answer": "C",
+   "explanation": "High Court judges retire at the age of 62."
+  },
+  {
+   "topic": "Judiciary",
+   "text": "Disputes between the Centre and a State fall under the original jurisdiction of the Supreme Court under Article:",
+   "opts": [
+    "226",
+    "32",
+    "136",
+    "131"
+   ],
+   "answer": "D",
+   "explanation": "Article 131 gives the Supreme Court exclusive original jurisdiction in such disputes."
+  },
+  {
+   "topic": "Judiciary",
+   "text": "The doctrine of the basic structure of the Constitution was laid down in the case of:",
+   "opts": [
+    "Golaknath v. State of Punjab (1967)",
+    "Minerva Mills v. Union of India (1980)",
+    "Kesavananda Bharati v. State of Kerala (1973)",
+    "Maneka Gandhi v. Union of India (1978)"
+   ],
+   "answer": "C",
+   "explanation": "The Supreme Court held that Parliament cannot alter the basic structure of the Constitution."
+  },
+  {
+   "topic": "Judiciary",
+   "text": "High Courts can issue writs for the enforcement of Fundamental Rights under Article:",
+   "opts": [
+    "136",
+    "131",
+    "32",
+    "226"
+   ],
+   "answer": "D",
+   "explanation": "Article 226 also lets High Courts issue writs for purposes other than Fundamental Rights."
+  },
+  {
+   "topic": "Federalism",
+   "text": "Which of the following subjects is in the Concurrent List?",
+   "opts": [
+    "Education",
+    "Public order",
+    "Foreign affairs",
+    "Defence"
+   ],
+   "answer": "A",
+   "explanation": "Education was moved from the State List to the Concurrent List by the 42nd Amendment."
+  },
+  {
+   "topic": "Federalism",
+   "text": "Residuary powers, which are not in any of the three lists, belong to the:",
+   "opts": [
+    "Local bodies",
+    "Union and States jointly",
+    "States",
+    "Union"
+   ],
+   "answer": "D",
+   "explanation": "Article 248 gives the Union Parliament power over residuary subjects."
+  },
+  {
+   "topic": "Federalism",
+   "text": "The Governor of a State is appointed by the:",
+   "opts": [
+    "President",
+    "Chief Justice of the High Court",
+    "Prime Minister",
+    "Chief Minister"
+   ],
+   "answer": "A",
+   "explanation": "Under Article 155 the Governor is appointed by the President."
+  },
+  {
+   "topic": "Local Government",
+   "text": "The 73rd Constitutional Amendment Act, 1992 relates to:",
+   "opts": [
+    "Municipalities",
+    "Panchayati Raj institutions",
+    "Right to Education",
+    "Anti-defection law"
+   ],
+   "answer": "B",
+   "explanation": "The 74th Amendment relates to urban local bodies."
+  },
+  {
+   "topic": "Local Government",
+   "text": "The Twelfth Schedule of the Constitution deals with the functions of:",
+   "opts": [
+    "Autonomous district councils",
+    "Municipalities",
+    "Union Territories",
+    "Panchayats"
+   ],
+   "answer": "B",
+   "explanation": "It lists 18 functions of municipalities; the Eleventh Schedule lists 29 subjects for Panchayats."
+  },
+  {
+   "topic": "Constitutional Bodies",
+   "text": "The Election Commission of India is established under Article:",
+   "opts": [
+    "324",
+    "148",
+    "280",
+    "315"
+   ],
+   "answer": "A",
+   "explanation": "Article 324 gives the Election Commission the superintendence, direction and control of elections."
+  },
+  {
+   "topic": "Constitutional Bodies",
+   "text": "The Comptroller and Auditor General of India is provided for under Article:",
+   "opts": [
+    "148",
+    "280",
+    "76",
+    "324"
+   ],
+   "answer": "A",
+   "explanation": "The CAG audits the accounts of the Union and the States. Article 76 is the Attorney General."
+  },
+  {
+   "topic": "Constitutional Bodies",
+   "text": "The Finance Commission is constituted by the President every:",
+   "opts": [
+    "5 years",
+    "3 years",
+    "10 years",
+    "4 years"
+   ],
+   "answer": "A",
+   "explanation": "Article 280 provides for a Finance Commission every five years or earlier."
+  },
+  {
+   "topic": "Amendments and Emergency",
+   "text": "The procedure for amending the Constitution is given in Article:",
+   "opts": [
+    "370",
+    "368",
+    "356",
+    "352"
+   ],
+   "answer": "B",
+   "explanation": "Article 368 gives Parliament the power to amend the Constitution."
+  },
+  {
+   "topic": "Amendments and Emergency",
+   "text": "After the 44th Amendment, a National Emergency under Article 352 cannot be declared on the ground of:",
+   "opts": [
+    "Armed rebellion",
+    "War",
+    "External aggression",
+    "Internal disturbance short of armed rebellion"
+   ],
+   "answer": "D",
+   "explanation": "The 44th Amendment replaced internal disturbance with armed rebellion."
+  },
+  {
+   "topic": "Amendments and Emergency",
+   "text": "President's Rule in a State is imposed under Article:",
+   "opts": [
+    "356",
+    "368",
+    "360",
+    "352"
+   ],
+   "answer": "A",
+   "explanation": "Article 356 deals with the failure of the constitutional machinery in a State."
+  }
+ ]
+}

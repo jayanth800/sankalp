@@ -1,0 +1,536 @@
+{
+ "id": "geography-1",
+ "subject": "Geography",
+ "title": "Geography: Physical, Indian and World (Set 1)",
+ "description": "Practice questions written for Sankalp from the UPSC syllabus. They are not UPSC previous-year questions.",
+ "questions": [
+  {
+   "topic": "Geomorphology",
+   "text": "The boundary between the Earth's crust and the mantle is called the:",
+   "opts": [
+    "Conrad discontinuity",
+    "Gutenberg discontinuity",
+    "Mohorovicic discontinuity (Moho)",
+    "Lehmann discontinuity"
+   ],
+   "answer": "C",
+   "explanation": "The Gutenberg discontinuity separates the mantle from the core."
+  },
+  {
+   "topic": "Geomorphology",
+   "text": "Marble is a metamorphic rock formed from:",
+   "opts": [
+    "Sandstone",
+    "Shale",
+    "Granite",
+    "Limestone"
+   ],
+   "answer": "D",
+   "explanation": "Sandstone changes into quartzite and shale into slate."
+  },
+  {
+   "topic": "Geomorphology",
+   "text": "Granite is an example of:",
+   "opts": [
+    "A sedimentary rock",
+    "A metamorphic rock",
+    "An igneous rock",
+    "An organic rock"
+   ],
+   "answer": "C",
+   "explanation": "Igneous rocks form when magma or lava cools and solidifies."
+  },
+  {
+   "topic": "Geomorphology",
+   "text": "Fossils are most commonly found in:",
+   "opts": [
+    "Volcanic rocks",
+    "Igneous rocks",
+    "Sedimentary rocks",
+    "Metamorphic rocks"
+   ],
+   "answer": "C",
+   "explanation": "Layers of sediment can preserve the remains of organisms."
+  },
+  {
+   "topic": "Geomorphology",
+   "text": "The Deccan Traps are made mainly of:",
+   "opts": [
+    "Limestone",
+    "Granite",
+    "Basalt",
+    "Sandstone"
+   ],
+   "answer": "C",
+   "explanation": "They formed from massive lava flows."
+  },
+  {
+   "topic": "Climatology",
+   "text": "The ozone layer is found in the:",
+   "opts": [
+    "Stratosphere",
+    "Exosphere",
+    "Mesosphere",
+    "Troposphere"
+   ],
+   "answer": "A",
+   "explanation": "The ozone layer absorbs harmful ultraviolet radiation from the Sun."
+  },
+  {
+   "topic": "Climatology",
+   "text": "Most weather phenomena such as clouds and rainfall occur in the:",
+   "opts": [
+    "Troposphere",
+    "Mesosphere",
+    "Stratosphere",
+    "Thermosphere"
+   ],
+   "answer": "A",
+   "explanation": "The troposphere is the lowest layer of the atmosphere."
+  },
+  {
+   "topic": "Climatology",
+   "text": "In the Northern Hemisphere, winds are deflected to the right because of the:",
+   "opts": [
+    "Centrifugal force of the Sun",
+    "Coriolis force",
+    "Tidal force",
+    "Gravitational pull of the Moon"
+   ],
+   "answer": "B",
+   "explanation": "The deflection is to the left in the Southern Hemisphere."
+  },
+  {
+   "topic": "Climatology",
+   "text": "El Nino is associated with the unusual warming of ocean waters in the:",
+   "opts": [
+    "Southern Indian Ocean",
+    "Arctic Ocean",
+    "Northern Atlantic Ocean",
+    "Central and eastern equatorial Pacific Ocean"
+   ],
+   "answer": "D",
+   "explanation": "El Nino years are often linked to a weak Indian monsoon."
+  },
+  {
+   "topic": "Oceanography",
+   "text": "The deepest known point of the oceans, the Challenger Deep, is in the:",
+   "opts": [
+    "Tonga Trench",
+    "Puerto Rico Trench",
+    "Java Trench",
+    "Mariana Trench"
+   ],
+   "answer": "D",
+   "explanation": "The Mariana Trench is in the western Pacific Ocean."
+  },
+  {
+   "topic": "Oceanography",
+   "text": "The Gulf Stream is a:",
+   "opts": [
+    "Warm ocean current of the North Atlantic",
+    "Cold current of the Pacific Ocean",
+    "Warm current of the Indian Ocean",
+    "Cold current of the North Atlantic"
+   ],
+   "answer": "A",
+   "explanation": "It carries warm water towards north-western Europe."
+  },
+  {
+   "topic": "Oceanography",
+   "text": "Spring tides, the highest tides, occur when:",
+   "opts": [
+    "The Moon is at right angles to the Sun",
+    "The Sun, Moon and Earth are in a straight line",
+    "The Moon is farthest from the Earth",
+    "Only the Sun's gravity acts"
+   ],
+   "answer": "B",
+   "explanation": "This happens at the new moon and the full moon."
+  },
+  {
+   "topic": "World Geography",
+   "text": "The Prime Meridian (0 degrees longitude) passes through:",
+   "opts": [
+    "Greenwich",
+    "Cairo",
+    "New York",
+    "Paris"
+   ],
+   "answer": "A",
+   "explanation": "Greenwich is in London."
+  },
+  {
+   "topic": "World Geography",
+   "text": "The Suez Canal connects the Mediterranean Sea with the:",
+   "opts": [
+    "Black Sea",
+    "Arabian Sea",
+    "Red Sea",
+    "Caspian Sea"
+   ],
+   "answer": "C",
+   "explanation": "The canal is in Egypt."
+  },
+  {
+   "topic": "World Geography",
+   "text": "The Panama Canal connects the Atlantic Ocean with the:",
+   "opts": [
+    "Indian Ocean",
+    "Southern Ocean",
+    "Arctic Ocean",
+    "Pacific Ocean"
+   ],
+   "answer": "D",
+   "explanation": "It shortens the sea route between the east and west coasts of the Americas."
+  },
+  {
+   "topic": "World Geography",
+   "text": "The Strait of Gibraltar connects the Atlantic Ocean with the:",
+   "opts": [
+    "Red Sea",
+    "Baltic Sea",
+    "Black Sea",
+    "Mediterranean Sea"
+   ],
+   "answer": "D",
+   "explanation": "It separates Spain in Europe from Morocco in Africa."
+  },
+  {
+   "topic": "World Geography",
+   "text": "The Sahara, the largest hot desert in the world, is in:",
+   "opts": [
+    "Africa",
+    "Asia",
+    "South America",
+    "Australia"
+   ],
+   "answer": "A",
+   "explanation": "Antarctica is the largest desert overall."
+  },
+  {
+   "topic": "Physiography of India",
+   "text": "The Himalayas are classified as:",
+   "opts": [
+    "Young fold mountains",
+    "Residual mountains",
+    "Volcanic mountains",
+    "Old block mountains"
+   ],
+   "answer": "A",
+   "explanation": "They are still rising and are prone to earthquakes."
+  },
+  {
+   "topic": "Physiography of India",
+   "text": "The oldest fold mountain range in India is the:",
+   "opts": [
+    "Aravalli range",
+    "Vindhya range",
+    "Western Ghats",
+    "Himalayas"
+   ],
+   "answer": "A",
+   "explanation": "The Aravallis are among the oldest fold mountains in the world."
+  },
+  {
+   "topic": "Physiography of India",
+   "text": "Which is the highest peak lying entirely within India?",
+   "opts": [
+    "Kanchenjunga",
+    "Nanga Parbat",
+    "Mount Everest",
+    "Nanda Devi"
+   ],
+   "answer": "D",
+   "explanation": "Kanchenjunga is on the India-Nepal border and Everest on the Nepal-China border."
+  },
+  {
+   "topic": "Physiography of India",
+   "text": "The Western Ghats are also known in Maharashtra as the:",
+   "opts": [
+    "Anamalai",
+    "Sahyadri",
+    "Cardamom Hills",
+    "Nilgiri"
+   ],
+   "answer": "B",
+   "explanation": "They run parallel to the west coast of peninsular India."
+  },
+  {
+   "topic": "Physiography of India",
+   "text": "The Tropic of Cancer passes through how many Indian States?",
+   "opts": [
+    "9",
+    "7",
+    "6",
+    "8"
+   ],
+   "answer": "D",
+   "explanation": "They are Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram."
+  },
+  {
+   "topic": "Physiography of India",
+   "text": "The Standard Meridian of India (82 degrees 30 minutes East) passes near:",
+   "opts": [
+    "Mirzapur (Prayagraj region)",
+    "Mumbai",
+    "Kolkata",
+    "Chennai"
+   ],
+   "answer": "A",
+   "explanation": "Indian Standard Time is 5 hours 30 minutes ahead of GMT."
+  },
+  {
+   "topic": "Physiography of India",
+   "text": "The Palk Strait separates India from:",
+   "opts": [
+    "Myanmar",
+    "Sri Lanka",
+    "The Maldives",
+    "Indonesia"
+   ],
+   "answer": "B",
+   "explanation": "It lies between Tamil Nadu and Sri Lanka."
+  },
+  {
+   "topic": "Physiography of India",
+   "text": "The Ten Degree Channel separates:",
+   "opts": [
+    "India from Sri Lanka",
+    "The Andaman Islands from the Nicobar Islands",
+    "Minicoy from the rest of Lakshadweep",
+    "Lakshadweep from the Maldives"
+   ],
+   "answer": "B",
+   "explanation": "The Nine Degree Channel separates Minicoy from the rest of Lakshadweep."
+  },
+  {
+   "topic": "Physiography of India",
+   "text": "Consider the following statements: 1. The Western Ghats receive heavy rainfall from the south-west monsoon. 2. The interior of the Deccan plateau lies in the rain shadow of the Western Ghats. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "Both statements are correct."
+  },
+  {
+   "topic": "Physiography of India",
+   "text": "Consider the following statements: 1. The Thar Desert lies mainly in Rajasthan. 2. The Rann of Kutch is in Gujarat. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "Both statements are correct."
+  },
+  {
+   "topic": "Drainage",
+   "text": "The longest river of peninsular India is the:",
+   "opts": [
+    "Kaveri",
+    "Godavari",
+    "Mahanadi",
+    "Krishna"
+   ],
+   "answer": "B",
+   "explanation": "The Godavari is often called the Dakshina Ganga."
+  },
+  {
+   "topic": "Drainage",
+   "text": "Which pair of rivers flows westwards into the Arabian Sea through rift valleys?",
+   "opts": [
+    "Godavari and Krishna",
+    "Mahanadi and Kaveri",
+    "Narmada and Tapi",
+    "Ganga and Yamuna"
+   ],
+   "answer": "C",
+   "explanation": "Most peninsular rivers flow eastwards into the Bay of Bengal."
+  },
+  {
+   "topic": "Drainage",
+   "text": "Which of the following is a tributary of the Ganga?",
+   "opts": [
+    "Sutlej",
+    "Ravi",
+    "Jhelum",
+    "Gandak"
+   ],
+   "answer": "D",
+   "explanation": "The Sutlej, Jhelum and Ravi belong to the Indus river system."
+  },
+  {
+   "topic": "Drainage",
+   "text": "Which river basin is the largest in India?",
+   "opts": [
+    "Godavari",
+    "Ganga",
+    "Brahmaputra",
+    "Indus"
+   ],
+   "answer": "B",
+   "explanation": "The Ganga basin covers a large part of northern and eastern India."
+  },
+  {
+   "topic": "Drainage",
+   "text": "Chilika Lake, the largest brackish-water lagoon in India, is in:",
+   "opts": [
+    "Andhra Pradesh",
+    "Odisha",
+    "West Bengal",
+    "Kerala"
+   ],
+   "answer": "B",
+   "explanation": "Vembanad Lake is in Kerala and Pulicat Lake is on the Andhra Pradesh-Tamil Nadu border."
+  },
+  {
+   "topic": "Drainage",
+   "text": "Sambhar Lake, the largest inland salt lake of India, is in:",
+   "opts": [
+    "Gujarat",
+    "Haryana",
+    "Madhya Pradesh",
+    "Rajasthan"
+   ],
+   "answer": "D",
+   "explanation": "It lies near Jaipur."
+  },
+  {
+   "topic": "Drainage",
+   "text": "The Sundarbans delta is formed by the:",
+   "opts": [
+    "Indus and Sutlej rivers",
+    "Ganga and Brahmaputra rivers",
+    "Godavari and Krishna rivers",
+    "Narmada and Tapi rivers"
+   ],
+   "answer": "B",
+   "explanation": "It has the largest mangrove forests in the world."
+  },
+  {
+   "topic": "Climate",
+   "text": "The south-west monsoon normally arrives first on the coast of:",
+   "opts": [
+    "Kerala",
+    "Tamil Nadu",
+    "West Bengal",
+    "Gujarat"
+   ],
+   "answer": "A",
+   "explanation": "Its normal onset date over Kerala is around 1 June."
+  },
+  {
+   "topic": "Climate",
+   "text": "The winter rainfall on the Tamil Nadu coast is brought mainly by the:",
+   "opts": [
+    "Retreating north-east monsoon",
+    "Loo winds",
+    "South-west monsoon",
+    "Western disturbances"
+   ],
+   "answer": "A",
+   "explanation": "Western disturbances bring winter rain to north-western India."
+  },
+  {
+   "topic": "Climate",
+   "text": "The hot, dry and dusty wind that blows over north-western India in summer is called:",
+   "opts": [
+    "Kal Baisakhi",
+    "Chinook",
+    "Mango showers",
+    "Loo"
+   ],
+   "answer": "D",
+   "explanation": "Mango showers fall in Kerala and Karnataka, and Kal Baisakhi in West Bengal. The Chinook blows in North America."
+  },
+  {
+   "topic": "Soils",
+   "text": "Which soil, rich in lime, iron and magnesia and good at holding moisture, is ideal for cotton?",
+   "opts": [
+    "Alluvial soil",
+    "Black soil",
+    "Red soil",
+    "Laterite soil"
+   ],
+   "answer": "B",
+   "explanation": "Black soil is also called regur and is found mainly on the Deccan plateau."
+  },
+  {
+   "topic": "Soils",
+   "text": "The most widespread soil group in India is:",
+   "opts": [
+    "Black soil",
+    "Red soil",
+    "Alluvial soil",
+    "Desert soil"
+   ],
+   "answer": "C",
+   "explanation": "It is found in the Northern Plains and is highly fertile."
+  },
+  {
+   "topic": "Agriculture",
+   "text": "Which of the following is a Kharif crop?",
+   "opts": [
+    "Barley",
+    "Wheat",
+    "Rice",
+    "Mustard"
+   ],
+   "answer": "C",
+   "explanation": "Kharif crops are sown with the onset of the south-west monsoon; wheat, barley and mustard are Rabi crops."
+  },
+  {
+   "topic": "Agriculture",
+   "text": "Which of the following is a Rabi crop?",
+   "opts": [
+    "Rice",
+    "Wheat",
+    "Cotton",
+    "Bajra"
+   ],
+   "answer": "B",
+   "explanation": "Rabi crops are sown in winter and harvested in spring."
+  },
+  {
+   "topic": "Agriculture",
+   "text": "India's largest tea-producing State is:",
+   "opts": [
+    "Kerala",
+    "Himachal Pradesh",
+    "Assam",
+    "Karnataka"
+   ],
+   "answer": "C",
+   "explanation": "Darjeeling in West Bengal is also famous for its tea."
+  },
+  {
+   "topic": "Agriculture",
+   "text": "Which State is the largest producer of jute in India?",
+   "opts": [
+    "Punjab",
+    "Gujarat",
+    "West Bengal",
+    "Rajasthan"
+   ],
+   "answer": "C",
+   "explanation": "Jute grows on the delta soils along the Hooghly."
+  },
+  {
+   "topic": "Agriculture",
+   "text": "The Green Revolution in India mainly increased the production of:",
+   "opts": [
+    "Wheat and rice",
+    "Cotton and jute",
+    "Pulses and oilseeds",
+    "Tea and coffee"
+   ],
+   "answer": "A",
+   "explanation": "It began in the 1960s with high-yielding varieties, first in Punjab, Haryana and western Uttar Pradesh."
+  }
+ ]
+}

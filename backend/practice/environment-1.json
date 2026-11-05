@@ -1,0 +1,548 @@
+{
+ "id": "environment-1",
+ "subject": "Environment and Ecology",
+ "title": "Environment and Ecology: Ecosystems and Conservation (Set 1)",
+ "description": "Practice questions written for Sankalp from the UPSC syllabus. They are not UPSC previous-year questions.",
+ "questions": [
+  {
+   "topic": "Ecosystems",
+   "text": "In an ecosystem, green plants are called:",
+   "opts": [
+    "Secondary consumers",
+    "Decomposers",
+    "Producers",
+    "Primary consumers"
+   ],
+   "answer": "C",
+   "explanation": "Producers make food by photosynthesis."
+  },
+  {
+   "topic": "Ecosystems",
+   "text": "Which of the following is an abiotic component of an ecosystem?",
+   "opts": [
+    "Sunlight",
+    "Grass",
+    "Fungi",
+    "Bacteria"
+   ],
+   "answer": "A",
+   "explanation": "Abiotic components are the non-living parts such as light, temperature, water and soil."
+  },
+  {
+   "topic": "Ecosystems",
+   "text": "Which of the following is a primary consumer?",
+   "opts": [
+    "Hawk",
+    "Grasshopper",
+    "Tiger",
+    "Snake"
+   ],
+   "answer": "B",
+   "explanation": "Primary consumers are herbivores that feed directly on producers."
+  },
+  {
+   "topic": "Ecosystems",
+   "text": "According to the ten per cent law, the energy passed from one trophic level to the next is about:",
+   "opts": [
+    "10 per cent",
+    "90 per cent",
+    "50 per cent",
+    "25 per cent"
+   ],
+   "answer": "A",
+   "explanation": "The rest is lost mainly as heat during respiration."
+  },
+  {
+   "topic": "Ecosystems",
+   "text": "Which of the following organisms is a decomposer?",
+   "opts": [
+    "Lion",
+    "Frog",
+    "Grasshopper",
+    "Fungi"
+   ],
+   "answer": "D",
+   "explanation": "Decomposers break down dead matter and recycle nutrients."
+  },
+  {
+   "topic": "Ecosystems",
+   "text": "Bacteria of the genus Rhizobium, which fix atmospheric nitrogen, live in the root nodules of:",
+   "opts": [
+    "Mangroves",
+    "Cacti",
+    "Leguminous plants",
+    "Cereal crops"
+   ],
+   "answer": "C",
+   "explanation": "Pulses such as gram and peas are legumes."
+  },
+  {
+   "topic": "Ecosystems",
+   "text": "Biomagnification refers to the:",
+   "opts": [
+    "Increase in the concentration of toxic substances at higher trophic levels",
+    "Rise in sea level",
+    "Growth of plants in polluted water",
+    "Increase in the number of species"
+   ],
+   "answer": "A",
+   "explanation": "DDT is a classic example."
+  },
+  {
+   "topic": "Ecosystems",
+   "text": "Excess nitrates and phosphates in a water body can lead to:",
+   "opts": [
+    "Ocean acidification",
+    "Eutrophication",
+    "Biomagnification",
+    "Desertification"
+   ],
+   "answer": "B",
+   "explanation": "Algal blooms deplete the oxygen and harm aquatic life."
+  },
+  {
+   "topic": "Ecosystems",
+   "text": "The treeless Arctic biome with permanently frozen subsoil is called:",
+   "opts": [
+    "Steppe",
+    "Tundra",
+    "Taiga",
+    "Savanna"
+   ],
+   "answer": "B",
+   "explanation": "The taiga is the coniferous forest south of the tundra."
+  },
+  {
+   "topic": "Biodiversity",
+   "text": "A biodiversity hotspot is a region that has:",
+   "opts": [
+    "A large number of endemic species and has lost much of its original habitat",
+    "Only mangroves and coral reefs",
+    "Only large mammals and no human settlements",
+    "Only tropical rainforests with no threats"
+   ],
+   "answer": "A",
+   "explanation": "Hotspots are rich in endemic species but are under serious threat."
+  },
+  {
+   "topic": "Biodiversity",
+   "text": "How many biodiversity hotspots does India have?",
+   "opts": [
+    "2",
+    "6",
+    "8",
+    "4"
+   ],
+   "answer": "D",
+   "explanation": "They are the Himalaya, Indo-Burma, the Western Ghats and Sri Lanka, and Sundaland (Nicobar Islands)."
+  },
+  {
+   "topic": "Biodiversity",
+   "text": "The IUCN Red List records:",
+   "opts": [
+    "Only harmful invasive species",
+    "The protected areas of India",
+    "The conservation status of species",
+    "Only the endemic plants of the world"
+   ],
+   "answer": "C",
+   "explanation": "IUCN stands for the International Union for Conservation of Nature."
+  },
+  {
+   "topic": "Conservation",
+   "text": "Conserving species in their natural habitat, such as in national parks, is called:",
+   "opts": [
+    "Bioremediation",
+    "In-situ conservation",
+    "Ex-situ conservation",
+    "Biomagnification"
+   ],
+   "answer": "B",
+   "explanation": "Zoos and botanical gardens are examples of ex-situ conservation."
+  },
+  {
+   "topic": "Conservation",
+   "text": "Consider the following statements: 1. In-situ conservation protects species in their natural habitats. 2. Botanical gardens and zoos are examples of in-situ conservation. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "Botanical gardens and zoos are examples of ex-situ conservation."
+  },
+  {
+   "topic": "Conservation",
+   "text": "Biosphere Reserves in India are part of UNESCO's:",
+   "opts": [
+    "Clean Development Mechanism",
+    "World Heritage Programme",
+    "Global Environment Facility",
+    "Man and the Biosphere Programme"
+   ],
+   "answer": "D",
+   "explanation": "The programme promotes conservation together with sustainable use by local people."
+  },
+  {
+   "topic": "Conservation",
+   "text": "Project Tiger was launched in India in:",
+   "opts": [
+    "1952",
+    "1980",
+    "1973",
+    "1992"
+   ],
+   "answer": "C",
+   "explanation": "It was launched at Jim Corbett National Park in what is now Uttarakhand."
+  },
+  {
+   "topic": "Conservation",
+   "text": "Project Elephant was launched in:",
+   "opts": [
+    "1973",
+    "2002",
+    "1992",
+    "1980"
+   ],
+   "answer": "C",
+   "explanation": "It aims to protect elephants and their habitats and corridors."
+  },
+  {
+   "topic": "Protected Areas",
+   "text": "Kaziranga National Park is famous for the:",
+   "opts": [
+    "One-horned rhinoceros",
+    "Red panda",
+    "Asiatic lion",
+    "Snow leopard"
+   ],
+   "answer": "A",
+   "explanation": "It is in Assam."
+  },
+  {
+   "topic": "Protected Areas",
+   "text": "The Gir forest in Gujarat is the natural habitat of the:",
+   "opts": [
+    "Snow leopard",
+    "Asiatic lion",
+    "One-horned rhinoceros",
+    "Bengal tiger"
+   ],
+   "answer": "B",
+   "explanation": "It is the only wild home of the Asiatic lion."
+  },
+  {
+   "topic": "Protected Areas",
+   "text": "Which national park, set up in 1936 as Hailey National Park, is the oldest in India?",
+   "opts": [
+    "Kaziranga National Park",
+    "Bandipur National Park",
+    "Ranthambore National Park",
+    "Jim Corbett National Park"
+   ],
+   "answer": "D",
+   "explanation": "It is in Uttarakhand."
+  },
+  {
+   "topic": "Protected Areas",
+   "text": "The Sundarbans, a vast mangrove forest, is famous for the:",
+   "opts": [
+    "Snow leopard",
+    "Asiatic lion",
+    "Royal Bengal tiger",
+    "Great Indian bustard"
+   ],
+   "answer": "C",
+   "explanation": "It lies in the delta of the Ganga and the Brahmaputra."
+  },
+  {
+   "topic": "Protected Areas",
+   "text": "Keoladeo National Park, a famous bird sanctuary, is in:",
+   "opts": [
+    "Rajasthan",
+    "Gujarat",
+    "Odisha",
+    "Assam"
+   ],
+   "answer": "A",
+   "explanation": "It is at Bharatpur."
+  },
+  {
+   "topic": "Environmental Laws",
+   "text": "The Wildlife (Protection) Act was enacted in:",
+   "opts": [
+    "1980",
+    "1986",
+    "2002",
+    "1972"
+   ],
+   "answer": "D",
+   "explanation": "It provides for the protection of wild animals and the creation of protected areas."
+  },
+  {
+   "topic": "Environmental Laws",
+   "text": "The Environment (Protection) Act was passed in:",
+   "opts": [
+    "2010",
+    "1986",
+    "1981",
+    "1972"
+   ],
+   "answer": "B",
+   "explanation": "It was enacted after the Bhopal gas tragedy of 1984."
+  },
+  {
+   "topic": "Environmental Laws",
+   "text": "The Air (Prevention and Control of Pollution) Act was enacted in:",
+   "opts": [
+    "1981",
+    "1992",
+    "1986",
+    "1974"
+   ],
+   "answer": "A",
+   "explanation": "The Water Act was passed in 1974."
+  },
+  {
+   "topic": "Environmental Laws",
+   "text": "The National Green Tribunal was established in:",
+   "opts": [
+    "1986",
+    "1999",
+    "2015",
+    "2010"
+   ],
+   "answer": "D",
+   "explanation": "It deals with environmental cases."
+  },
+  {
+   "topic": "Environmental Laws",
+   "text": "The Biological Diversity Act was passed in:",
+   "opts": [
+    "2010",
+    "2002",
+    "1986",
+    "1992"
+   ],
+   "answer": "B",
+   "explanation": "It follows the Convention on Biological Diversity."
+  },
+  {
+   "topic": "Environmental Laws",
+   "text": "The Forest (Conservation) Act, 1980 regulates the:",
+   "opts": [
+    "Hunting of wild animals",
+    "Diversion of forest land for non-forest purposes",
+    "Pollution of rivers",
+    "Trade in wildlife products"
+   ],
+   "answer": "B",
+   "explanation": "It requires the Centre's approval before forest land is used for other purposes."
+  },
+  {
+   "topic": "Environmental Laws",
+   "text": "Consider the following statements: 1. The Wildlife (Protection) Act, 1972 provides for the creation of National Parks and Sanctuaries. 2. The Environment (Protection) Act, 1986 was enacted after the Bhopal gas tragedy. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "Both statements are correct."
+  },
+  {
+   "topic": "Environmental Movements",
+   "text": "The Chipko Movement, in which villagers hugged trees to save them, began in the present-day State of:",
+   "opts": [
+    "Rajasthan",
+    "Karnataka",
+    "Kerala",
+    "Uttarakhand"
+   ],
+   "answer": "D",
+   "explanation": "Sunderlal Bahuguna and Gaura Devi are associated with it."
+  },
+  {
+   "topic": "Environmental Movements",
+   "text": "The campaign to save Silent Valley, a tropical evergreen forest, was in:",
+   "opts": [
+    "Assam",
+    "Himachal Pradesh",
+    "Kerala",
+    "Odisha"
+   ],
+   "answer": "C",
+   "explanation": "It was a famous campaign against a hydroelectric project."
+  },
+  {
+   "topic": "International Conventions",
+   "text": "The Montreal Protocol (1987) aims to protect the:",
+   "opts": [
+    "Wetlands",
+    "Ozone layer",
+    "Coral reefs",
+    "Migratory birds"
+   ],
+   "answer": "B",
+   "explanation": "It phases out ozone-depleting substances such as CFCs."
+  },
+  {
+   "topic": "International Conventions",
+   "text": "The Ramsar Convention is about the conservation of:",
+   "opts": [
+    "Wetlands",
+    "Forests",
+    "Whales",
+    "Deserts"
+   ],
+   "answer": "A",
+   "explanation": "It was signed in 1971 at Ramsar in Iran."
+  },
+  {
+   "topic": "International Conventions",
+   "text": "The Convention on Biological Diversity was opened for signature at the:",
+   "opts": [
+    "Rio Earth Summit (1992)",
+    "Kyoto Conference (1997)",
+    "Stockholm Conference (1972)",
+    "Paris Conference (2015)"
+   ],
+   "answer": "A",
+   "explanation": "It has three goals: conservation, sustainable use and fair sharing of benefits."
+  },
+  {
+   "topic": "International Conventions",
+   "text": "The Paris Agreement (2015) aims to hold the rise in global average temperature to:",
+   "opts": [
+    "Well below 2 degrees Celsius above pre-industrial levels",
+    "Below 0.5 degrees Celsius",
+    "Below 10 degrees Celsius",
+    "Exactly 5 degrees Celsius"
+   ],
+   "answer": "A",
+   "explanation": "It also urges efforts to limit the rise to 1.5 degrees Celsius."
+  },
+  {
+   "topic": "International Conventions",
+   "text": "The Kyoto Protocol is related to:",
+   "opts": [
+    "Trade in endangered species",
+    "Protecting wetlands",
+    "Reducing greenhouse gas emissions",
+    "Controlling hazardous waste"
+   ],
+   "answer": "C",
+   "explanation": "It set binding emission targets for developed countries."
+  },
+  {
+   "topic": "International Conventions",
+   "text": "The Basel Convention deals with:",
+   "opts": [
+    "Ozone-depleting substances",
+    "Biodiversity",
+    "The transboundary movement of hazardous wastes",
+    "Wetlands"
+   ],
+   "answer": "C",
+   "explanation": "It aims to control the export and import of hazardous waste."
+  },
+  {
+   "topic": "International Conventions",
+   "text": "CITES regulates international trade in:",
+   "opts": [
+    "Petroleum",
+    "Timber only",
+    "Endangered species of wild animals and plants",
+    "Hazardous chemicals"
+   ],
+   "answer": "C",
+   "explanation": "CITES stands for the Convention on International Trade in Endangered Species of Wild Fauna and Flora."
+  },
+  {
+   "topic": "Pollution",
+   "text": "Acid rain is mainly caused by emissions of:",
+   "opts": [
+    "Carbon monoxide and methane",
+    "Oxygen and nitrogen",
+    "Hydrogen and helium",
+    "Sulphur dioxide and nitrogen oxides"
+   ],
+   "answer": "D",
+   "explanation": "These gases react with water in the air to form acids."
+  },
+  {
+   "topic": "Pollution",
+   "text": "Which of the following is a greenhouse gas?",
+   "opts": [
+    "Argon",
+    "Neon",
+    "Helium",
+    "Methane"
+   ],
+   "answer": "D",
+   "explanation": "Carbon dioxide and nitrous oxide are other greenhouse gases."
+  },
+  {
+   "topic": "Pollution",
+   "text": "Bioremediation uses:",
+   "opts": [
+    "Nuclear reactions",
+    "Chemical fertilisers",
+    "Living organisms such as bacteria to clean up pollutants",
+    "Large dams to store water"
+   ],
+   "answer": "C",
+   "explanation": "It is used to treat oil spills and contaminated soil."
+  },
+  {
+   "topic": "Climate Change",
+   "text": "The gas mainly responsible for the depletion of the ozone layer is:",
+   "opts": [
+    "Methane",
+    "Nitrogen",
+    "Carbon dioxide",
+    "Chlorofluorocarbons (CFCs)"
+   ],
+   "answer": "D",
+   "explanation": "CFCs were used in refrigerators and aerosol sprays."
+  },
+  {
+   "topic": "Climate Change",
+   "text": "Paddy fields and cattle are important sources of which greenhouse gas?",
+   "opts": [
+    "Argon",
+    "Methane",
+    "Ozone",
+    "Helium"
+   ],
+   "answer": "B",
+   "explanation": "Methane is produced when organic matter decays without oxygen."
+  },
+  {
+   "topic": "Climate Change",
+   "text": "Mangroves help coastal areas mainly by:",
+   "opts": [
+    "Protecting the coast from storms and erosion",
+    "Increasing the salinity of inland soil",
+    "Reducing the breeding of fish",
+    "Causing floods"
+   ],
+   "answer": "A",
+   "explanation": "They also act as nurseries for fish."
+  },
+  {
+   "topic": "Climate Change",
+   "text": "Coral reefs are mainly threatened by:",
+   "opts": [
+    "Falling carbon dioxide levels",
+    "Rising sea temperatures and ocean acidification",
+    "Advancing glaciers",
+    "Increased forest cover"
+   ],
+   "answer": "B",
+   "explanation": "Bleaching occurs when corals expel the algae that live in them."
+  }
+ ]
+}

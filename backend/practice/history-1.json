@@ -1,0 +1,536 @@
+{
+ "id": "history-1",
+ "subject": "History",
+ "title": "History: Ancient, Medieval and Modern India (Set 1)",
+ "description": "Practice questions written for Sankalp from the UPSC syllabus. They are not UPSC previous-year questions.",
+ "questions": [
+  {
+   "topic": "Indus Valley Civilisation",
+   "text": "Which Harappan site is known for its dockyard?",
+   "opts": [
+    "Mohenjo-daro",
+    "Lothal",
+    "Kalibangan",
+    "Harappa"
+   ],
+   "answer": "B",
+   "explanation": "Lothal in Gujarat had a dockyard, which points to maritime trade."
+  },
+  {
+   "topic": "Indus Valley Civilisation",
+   "text": "The Great Bath was found at:",
+   "opts": [
+    "Harappa",
+    "Dholavira",
+    "Mohenjo-daro",
+    "Lothal"
+   ],
+   "answer": "C",
+   "explanation": "The Great Bath is a large public bath at Mohenjo-daro in present-day Sindh, Pakistan."
+  },
+  {
+   "topic": "Indus Valley Civilisation",
+   "text": "Dholavira, a major Harappan city, is located in the present-day State of:",
+   "opts": [
+    "Gujarat",
+    "Punjab",
+    "Rajasthan",
+    "Haryana"
+   ],
+   "answer": "A",
+   "explanation": "Dholavira is in the Kutch district of Gujarat and is a UNESCO World Heritage Site."
+  },
+  {
+   "topic": "Indus Valley Civilisation",
+   "text": "Consider the following statements: 1. The Harappan script has been deciphered. 2. Harappan cities used standardised bricks and weights. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "B",
+   "explanation": "The Harappan script is still undeciphered, but standardised bricks and weights are well known."
+  },
+  {
+   "topic": "Vedic Age",
+   "text": "The oldest of the four Vedas is the:",
+   "opts": [
+    "Rigveda",
+    "Atharvaveda",
+    "Samaveda",
+    "Yajurveda"
+   ],
+   "answer": "A",
+   "explanation": "The Rigveda is a collection of hymns and is the oldest Veda."
+  },
+  {
+   "topic": "Buddhism and Jainism",
+   "text": "Gautama Buddha delivered his first sermon at:",
+   "opts": [
+    "Kushinagar",
+    "Bodh Gaya",
+    "Lumbini",
+    "Sarnath"
+   ],
+   "answer": "D",
+   "explanation": "He was born at Lumbini, attained enlightenment at Bodh Gaya and died at Kushinagar."
+  },
+  {
+   "topic": "Sangam Age",
+   "text": "Sangam literature was composed in:",
+   "opts": [
+    "Telugu",
+    "Sanskrit",
+    "Kannada",
+    "Tamil"
+   ],
+   "answer": "D",
+   "explanation": "The Sangam texts are the earliest known Tamil literature."
+  },
+  {
+   "topic": "Mauryan Empire",
+   "text": "Chandragupta Maurya founded the Maurya Empire with the help of:",
+   "opts": [
+    "Chanakya (Kautilya)",
+    "Megasthenes",
+    "Fa-Hien",
+    "Kalidasa"
+   ],
+   "answer": "A",
+   "explanation": "Kautilya is the traditional author of the Arthashastra."
+  },
+  {
+   "topic": "Mauryan Empire",
+   "text": "The Greek ambassador at the court of Chandragupta Maurya who wrote Indica was:",
+   "opts": [
+    "Seleucus Nicator",
+    "Fa-Hien",
+    "Megasthenes",
+    "Hiuen Tsang"
+   ],
+   "answer": "C",
+   "explanation": "Seleucus Nicator was the Greek ruler whom Chandragupta defeated."
+  },
+  {
+   "topic": "Mauryan Empire",
+   "text": "Ashoka is said to have embraced Buddhism after the:",
+   "opts": [
+    "Battle of Magadha",
+    "Battle of the Hydaspes",
+    "Battle of Taxila",
+    "Kalinga War"
+   ],
+   "answer": "D",
+   "explanation": "The Kalinga War (around 261 BCE) caused great bloodshed and led Ashoka to follow dhamma."
+  },
+  {
+   "topic": "Mauryan Empire",
+   "text": "Most Ashokan inscriptions in India are in the:",
+   "opts": [
+    "Prakrit language and Brahmi script",
+    "Sanskrit language and Devanagari script",
+    "Tamil language and Vatteluttu script",
+    "Pali language and Kharosthi script"
+   ],
+   "answer": "A",
+   "explanation": "In the north-west, some edicts used Kharosthi, Greek and Aramaic."
+  },
+  {
+   "topic": "Gupta Age",
+   "text": "The Prayag Prashasti (Allahabad Pillar inscription) was composed by Harishena in praise of:",
+   "opts": [
+    "Kumaragupta I",
+    "Samudragupta",
+    "Chandragupta II",
+    "Skandagupta"
+   ],
+   "answer": "B",
+   "explanation": "It describes the conquests of Samudragupta."
+  },
+  {
+   "topic": "Gupta Age",
+   "text": "The Chinese traveller Fa-Hien visited India during the reign of:",
+   "opts": [
+    "Chandragupta II",
+    "Samudragupta",
+    "Ashoka",
+    "Harshavardhana"
+   ],
+   "answer": "A",
+   "explanation": "Fa-Hien visited India in the early fifth century CE."
+  },
+  {
+   "topic": "Gupta Age",
+   "text": "The astronomer and mathematician who wrote the Aryabhatiya was:",
+   "opts": [
+    "Aryabhata",
+    "Varahamihira",
+    "Brahmagupta",
+    "Bhaskara II"
+   ],
+   "answer": "A",
+   "explanation": "Aryabhata lived in the Gupta period."
+  },
+  {
+   "topic": "Delhi Sultanate",
+   "text": "The first ruler of the Slave (Mamluk) dynasty of the Delhi Sultanate was:",
+   "opts": [
+    "Balban",
+    "Raziya Sultan",
+    "Qutb-ud-din Aibak",
+    "Iltutmish"
+   ],
+   "answer": "C",
+   "explanation": "Raziya Sultan, the daughter of Iltutmish, was the first woman ruler of the Sultanate."
+  },
+  {
+   "topic": "Delhi Sultanate",
+   "text": "The Qutub Minar in Delhi was begun by Qutb-ud-din Aibak and completed by:",
+   "opts": [
+    "Alauddin Khalji",
+    "Balban",
+    "Firoz Shah Tughlaq",
+    "Iltutmish"
+   ],
+   "answer": "D",
+   "explanation": "Iltutmish completed it in the early thirteenth century."
+  },
+  {
+   "topic": "Delhi Sultanate",
+   "text": "Muhammad bin Tughlaq shifted his capital from Delhi to:",
+   "opts": [
+    "Fatehpur Sikri",
+    "Lahore",
+    "Daulatabad",
+    "Agra"
+   ],
+   "answer": "C",
+   "explanation": "Daulatabad (Devagiri) is in present-day Maharashtra."
+  },
+  {
+   "topic": "Delhi Sultanate",
+   "text": "Which Delhi Sultan introduced market control measures to keep the prices of goods low?",
+   "opts": [
+    "Ibrahim Lodi",
+    "Alauddin Khalji",
+    "Firoz Shah Tughlaq",
+    "Balban"
+   ],
+   "answer": "B",
+   "explanation": "His price control supported a large standing army."
+  },
+  {
+   "topic": "Vijayanagara and Bhakti",
+   "text": "The Vijayanagara Empire was founded in 1336 by:",
+   "opts": [
+    "Harihara and Bukka",
+    "Deva Raya II",
+    "Rama Raya",
+    "Krishnadevaraya"
+   ],
+   "answer": "A",
+   "explanation": "They belonged to the Sangama dynasty."
+  },
+  {
+   "topic": "Vijayanagara and Bhakti",
+   "text": "Which Bhakti saint composed couplets (dohas) and criticised ritualism among both Hindus and Muslims?",
+   "opts": [
+    "Kabir",
+    "Chaitanya",
+    "Tulsidas",
+    "Ramanuja"
+   ],
+   "answer": "A",
+   "explanation": "Kabir preached devotion to a formless God."
+  },
+  {
+   "topic": "Mughal Empire",
+   "text": "The First Battle of Panipat (1526) was fought between Babur and:",
+   "opts": [
+    "Ibrahim Lodi",
+    "Sher Shah Suri",
+    "Hemu",
+    "Rana Sanga"
+   ],
+   "answer": "A",
+   "explanation": "Babur's victory laid the foundation of the Mughal Empire."
+  },
+  {
+   "topic": "Mughal Empire",
+   "text": "Which Mughal emperor started the religious philosophy called Din-i-Ilahi?",
+   "opts": [
+    "Shah Jahan",
+    "Aurangzeb",
+    "Akbar",
+    "Jahangir"
+   ],
+   "answer": "C",
+   "explanation": "Akbar held religious discussions in the Ibadat Khana at Fatehpur Sikri."
+  },
+  {
+   "topic": "Mughal Empire",
+   "text": "Which ruler rebuilt the Grand Trunk Road from Sonargaon to the Indus?",
+   "opts": [
+    "Alauddin Khalji",
+    "Sher Shah Suri",
+    "Shah Jahan",
+    "Akbar"
+   ],
+   "answer": "B",
+   "explanation": "Sher Shah also issued a silver coin called the rupiya."
+  },
+  {
+   "topic": "Marathas",
+   "text": "Shivaji was crowned Chhatrapati at Raigad in:",
+   "opts": [
+    "1707",
+    "1674",
+    "1646",
+    "1665"
+   ],
+   "answer": "B",
+   "explanation": "His coronation took place in June 1674."
+  },
+  {
+   "topic": "Temple Architecture",
+   "text": "The Brihadeeswara temple at Thanjavur was built by the Chola ruler:",
+   "opts": [
+    "Rajendra I",
+    "Narasimhavarman II",
+    "Krishnadevaraya",
+    "Rajaraja I"
+   ],
+   "answer": "D",
+   "explanation": "Rajendra I built the city of Gangaikonda Cholapuram."
+  },
+  {
+   "topic": "Art and Culture",
+   "text": "The Khajuraho group of temples was built by the:",
+   "opts": [
+    "Pallavas",
+    "Chandela rulers",
+    "Cholas",
+    "Rashtrakutas"
+   ],
+   "answer": "B",
+   "explanation": "Khajuraho is in Madhya Pradesh and is a UNESCO World Heritage Site."
+  },
+  {
+   "topic": "Art and Culture",
+   "text": "The Ajanta caves, famous for their paintings, are in:",
+   "opts": [
+    "Karnataka",
+    "Madhya Pradesh",
+    "Odisha",
+    "Maharashtra"
+   ],
+   "answer": "D",
+   "explanation": "The paintings mainly show the life of the Buddha and the Jataka stories."
+  },
+  {
+   "topic": "Art and Culture",
+   "text": "The Sun Temple at Konark is in the State of:",
+   "opts": [
+    "Gujarat",
+    "Odisha",
+    "Karnataka",
+    "Tamil Nadu"
+   ],
+   "answer": "B",
+   "explanation": "The Konark temple is designed as a giant chariot of the Sun god. Gujarat has the Modhera Sun Temple."
+  },
+  {
+   "topic": "Advent of the British",
+   "text": "The Battle of Plassey (1757) was fought between the British East India Company and:",
+   "opts": [
+    "Tipu Sultan",
+    "Mir Qasim",
+    "Haider Ali",
+    "Siraj-ud-Daulah"
+   ],
+   "answer": "D",
+   "explanation": "Robert Clive led the Company, and Mir Jafar's betrayal helped the British win."
+  },
+  {
+   "topic": "Advent of the British",
+   "text": "The Subsidiary Alliance system was introduced by:",
+   "opts": [
+    "Warren Hastings",
+    "Lord Dalhousie",
+    "Lord Wellesley",
+    "Lord Cornwallis"
+   ],
+   "answer": "C",
+   "explanation": "Lord Dalhousie introduced the Doctrine of Lapse."
+  },
+  {
+   "topic": "Advent of the British",
+   "text": "The Permanent Settlement of Bengal (1793) was introduced by:",
+   "opts": [
+    "Thomas Munro",
+    "Lord William Bentinck",
+    "Lord Cornwallis",
+    "Lord Wellesley"
+   ],
+   "answer": "C",
+   "explanation": "It fixed the land revenue payable by the zamindars permanently."
+  },
+  {
+   "topic": "Revolt of 1857",
+   "text": "Consider the following statements: 1. The Revolt of 1857 began at Meerut. 2. It spread uniformly to all parts of India. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "The Revolt began at Meerut in May 1857, but large parts of India, especially the south, remained largely unaffected."
+  },
+  {
+   "topic": "Social Reform",
+   "text": "Sati was declared illegal in 1829 by:",
+   "opts": [
+    "Lord Ripon",
+    "Lord Dalhousie",
+    "Lord William Bentinck",
+    "Lord Canning"
+   ],
+   "answer": "C",
+   "explanation": "Raja Ram Mohan Roy campaigned against Sati."
+  },
+  {
+   "topic": "Social Reform",
+   "text": "The Arya Samaj was founded in 1875 by:",
+   "opts": [
+    "Ishwar Chandra Vidyasagar",
+    "Swami Dayanand Saraswati",
+    "Swami Vivekananda",
+    "Raja Ram Mohan Roy"
+   ],
+   "answer": "B",
+   "explanation": "Raja Ram Mohan Roy founded the Brahmo Samaj, and Vivekananda the Ramakrishna Mission."
+  },
+  {
+   "topic": "National Movement",
+   "text": "The first session of the Indian National Congress (1885) was presided over by:",
+   "opts": [
+    "Dadabhai Naoroji",
+    "Surendranath Banerjea",
+    "W. C. Bonnerjee",
+    "A. O. Hume"
+   ],
+   "answer": "C",
+   "explanation": "A. O. Hume, a retired civil servant, helped found the Congress."
+  },
+  {
+   "topic": "National Movement",
+   "text": "The Partition of Bengal in 1905 was carried out by Viceroy:",
+   "opts": [
+    "Lord Ripon",
+    "Lord Curzon",
+    "Lord Minto",
+    "Lord Hardinge"
+   ],
+   "answer": "B",
+   "explanation": "It led to the Swadeshi and Boycott movements."
+  },
+  {
+   "topic": "National Movement",
+   "text": "The Jallianwala Bagh massacre took place in Amritsar in:",
+   "opts": [
+    "1905",
+    "1922",
+    "1919",
+    "1930"
+   ],
+   "answer": "C",
+   "explanation": "It happened on 13 April 1919 under General Dyer's orders."
+  },
+  {
+   "topic": "Gandhian Era",
+   "text": "The Non-Cooperation Movement was withdrawn by Gandhi after the violent incident at:",
+   "opts": [
+    "Jallianwala Bagh",
+    "Dandi",
+    "Bardoli",
+    "Chauri Chaura"
+   ],
+   "answer": "D",
+   "explanation": "Chauri Chaura, in present-day Uttar Pradesh, took place in February 1922."
+  },
+  {
+   "topic": "Gandhian Era",
+   "text": "The Dandi March of 1930 was undertaken to break the:",
+   "opts": [
+    "Press law",
+    "Forest law",
+    "Rowlatt Act",
+    "Salt law"
+   ],
+   "answer": "D",
+   "explanation": "It started the Civil Disobedience Movement."
+  },
+  {
+   "topic": "Gandhian Era",
+   "text": "Consider the following statements: 1. The Civil Disobedience Movement was suspended under the Gandhi-Irwin Pact (1931). 2. Gandhi agreed to attend the Second Round Table Conference. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "Both statements are correct."
+  },
+  {
+   "topic": "Gandhian Era",
+   "text": "The Poona Pact (1932) was signed between Gandhi and:",
+   "opts": [
+    "Dr B. R. Ambedkar",
+    "Jawaharlal Nehru",
+    "Muhammad Ali Jinnah",
+    "Sardar Patel"
+   ],
+   "answer": "A",
+   "explanation": "It replaced separate electorates for the Depressed Classes with reserved seats in the general electorates."
+  },
+  {
+   "topic": "Gandhian Era",
+   "text": "The slogan Do or Die was given by Gandhi during the:",
+   "opts": [
+    "Khilafat Movement",
+    "Quit India Movement",
+    "Civil Disobedience Movement",
+    "Non-Cooperation Movement"
+   ],
+   "answer": "B",
+   "explanation": "The Quit India Movement was launched on 8 August 1942."
+  },
+  {
+   "topic": "Towards Independence",
+   "text": "The Cabinet Mission came to India in:",
+   "opts": [
+    "1944",
+    "1947",
+    "1942",
+    "1946"
+   ],
+   "answer": "D",
+   "explanation": "It proposed a three-tier federal structure and an interim government."
+  },
+  {
+   "topic": "Towards Independence",
+   "text": "The Azad Hind Government formed in 1943 and the slogan Jai Hind are associated with:",
+   "opts": [
+    "Subhas Chandra Bose",
+    "Bal Gangadhar Tilak",
+    "Lala Lajpat Rai",
+    "Bhagat Singh"
+   ],
+   "answer": "A",
+   "explanation": "He led the Indian National Army in South-East Asia."
+  }
+ ]
+}

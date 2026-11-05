@@ -1,0 +1,476 @@
+{
+ "id": "economy-1",
+ "subject": "Economy",
+ "title": "Economy: Basics, Banking and Public Finance (Set 1)",
+ "description": "Practice questions written for Sankalp from the UPSC syllabus. They are not UPSC previous-year questions.",
+ "questions": [
+  {
+   "topic": "National Income",
+   "text": "Gross Domestic Product (GDP) measures the:",
+   "opts": [
+    "Value of intermediate goods produced in a year",
+    "Total income of the government in a year",
+    "Market value of all final goods and services produced within a country in a year",
+    "Total exports of a country in a year"
+   ],
+   "answer": "C",
+   "explanation": "Only final goods and services are counted, to avoid double counting."
+  },
+  {
+   "topic": "National Income",
+   "text": "Per capita income is calculated by:",
+   "opts": [
+    "Dividing government revenue by the population",
+    "Multiplying national income by the population",
+    "Dividing national income by the population",
+    "Dividing GDP by the number of workers"
+   ],
+   "answer": "C",
+   "explanation": "It is an average and does not show how income is distributed."
+  },
+  {
+   "topic": "National Income",
+   "text": "Disguised unemployment in India is most commonly found in:",
+   "opts": [
+    "Information technology",
+    "Agriculture",
+    "Electronics manufacturing",
+    "Banking"
+   ],
+   "answer": "B",
+   "explanation": "Too many workers are engaged in farming, so some add nothing to output."
+  },
+  {
+   "topic": "Sectors",
+   "text": "Which of the following is a secondary sector activity?",
+   "opts": [
+    "Banking",
+    "Dairy farming",
+    "Manufacturing of steel",
+    "Fishing"
+   ],
+   "answer": "C",
+   "explanation": "The primary sector uses natural resources and the tertiary sector provides services."
+  },
+  {
+   "topic": "Inflation",
+   "text": "Which index does the RBI mainly use to track retail inflation?",
+   "opts": [
+    "Consumer Price Index (CPI)",
+    "Human Development Index (HDI)",
+    "Index of Industrial Production (IIP)",
+    "Wholesale Price Index (WPI)"
+   ],
+   "answer": "A",
+   "explanation": "The CPI measures changes in the prices of goods and services bought by households."
+  },
+  {
+   "topic": "Inflation",
+   "text": "A sustained fall in the general price level is called:",
+   "opts": [
+    "Stagflation",
+    "Disinflation",
+    "Reflation",
+    "Deflation"
+   ],
+   "answer": "D",
+   "explanation": "Disinflation is a fall in the rate of inflation, and stagflation is high inflation with slow growth."
+  },
+  {
+   "topic": "Banking and RBI",
+   "text": "The Reserve Bank of India was established in:",
+   "opts": [
+    "1949",
+    "1935",
+    "1969",
+    "1947"
+   ],
+   "answer": "B",
+   "explanation": "It began work on 1 April 1935 and was nationalised in 1949."
+  },
+  {
+   "topic": "Banking and RBI",
+   "text": "The rate at which the RBI lends short-term funds to commercial banks against government securities is the:",
+   "opts": [
+    "Reverse repo rate",
+    "Bank rate",
+    "Cash reserve ratio",
+    "Repo rate"
+   ],
+   "answer": "D",
+   "explanation": "The reverse repo rate is the rate at which the RBI borrows from banks."
+  },
+  {
+   "topic": "Banking and RBI",
+   "text": "The share of deposits that banks must keep with the RBI in cash is called the:",
+   "opts": [
+    "Cash Reserve Ratio (CRR)",
+    "Repo rate",
+    "Statutory Liquidity Ratio (SLR)",
+    "Bank rate"
+   ],
+   "answer": "A",
+   "explanation": "The SLR is the share banks must hold in liquid assets such as government securities, gold and cash."
+  },
+  {
+   "topic": "Banking and RBI",
+   "text": "Consider the following statements: 1. The repo rate is the rate at which the RBI borrows money from commercial banks. 2. The reverse repo rate is the rate at which the RBI lends money to commercial banks. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "D",
+   "explanation": "Both are reversed: the RBI lends at the repo rate and borrows at the reverse repo rate."
+  },
+  {
+   "topic": "Banking and RBI",
+   "text": "Currency notes in India, other than the one-rupee note, are issued by the:",
+   "opts": [
+    "Ministry of Finance",
+    "State Bank of India",
+    "Reserve Bank of India",
+    "Securities and Exchange Board of India"
+   ],
+   "answer": "C",
+   "explanation": "The one-rupee note and all coins are issued by the Government of India."
+  },
+  {
+   "topic": "Banking and RBI",
+   "text": "Fourteen major commercial banks were nationalised in India in:",
+   "opts": [
+    "1949",
+    "1991",
+    "1969",
+    "1955"
+   ],
+   "answer": "C",
+   "explanation": "Six more banks were nationalised in 1980."
+  },
+  {
+   "topic": "Financial Markets",
+   "text": "The securities market in India is regulated by the:",
+   "opts": [
+    "Reserve Bank of India",
+    "Insurance Regulatory and Development Authority",
+    "National Bank for Agriculture and Rural Development",
+    "Securities and Exchange Board of India (SEBI)"
+   ],
+   "answer": "D",
+   "explanation": "IRDAI regulates insurance and NABARD supports agriculture and rural credit."
+  },
+  {
+   "topic": "Financial Markets",
+   "text": "The Sensex is the stock market index of the:",
+   "opts": [
+    "Bombay Stock Exchange (BSE)",
+    "Multi Commodity Exchange",
+    "National Stock Exchange (NSE)",
+    "Calcutta Stock Exchange"
+   ],
+   "answer": "A",
+   "explanation": "The Nifty 50 is the benchmark index of the NSE."
+  },
+  {
+   "topic": "Financial Markets",
+   "text": "The National Bank for Agriculture and Rural Development (NABARD) was set up in:",
+   "opts": [
+    "1991",
+    "1982",
+    "1975",
+    "1969"
+   ],
+   "answer": "B",
+   "explanation": "It is the apex development bank for agriculture and rural development."
+  },
+  {
+   "topic": "Public Finance",
+   "text": "The Annual Financial Statement (Union Budget) is laid before Parliament under Article:",
+   "opts": [
+    "110",
+    "112",
+    "280",
+    "148"
+   ],
+   "answer": "B",
+   "explanation": "Article 110 defines a Money Bill and Article 280 provides for the Finance Commission."
+  },
+  {
+   "topic": "Public Finance",
+   "text": "Fiscal deficit is equal to:",
+   "opts": [
+    "Total receipts minus total expenditure",
+    "Revenue expenditure minus revenue receipts",
+    "Capital expenditure minus capital receipts",
+    "Total expenditure minus total receipts excluding borrowings"
+   ],
+   "answer": "D",
+   "explanation": "The second option describes the revenue deficit."
+  },
+  {
+   "topic": "Public Finance",
+   "text": "Revenue deficit is the excess of:",
+   "opts": [
+    "Capital expenditure over capital receipts",
+    "Total expenditure over total receipts excluding borrowings",
+    "Revenue expenditure over revenue receipts",
+    "Imports over exports"
+   ],
+   "answer": "C",
+   "explanation": "It shows the government's current spending exceeding its current receipts."
+  },
+  {
+   "topic": "Public Finance",
+   "text": "Consider the following statements: 1. The Union Budget is presented by the Finance Minister in the Lok Sabha. 2. A Money Bill can be introduced in the Rajya Sabha. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "A Money Bill can be introduced only in the Lok Sabha."
+  },
+  {
+   "topic": "Public Finance",
+   "text": "The Goods and Services Tax (GST) was introduced in India on:",
+   "opts": [
+    "1 July 2017",
+    "15 August 2015",
+    "26 January 2018",
+    "1 April 2016"
+   ],
+   "answer": "A",
+   "explanation": "It was enabled by the 101st Constitutional Amendment Act, 2016."
+  },
+  {
+   "topic": "Public Finance",
+   "text": "The GST Council is provided for under Article:",
+   "opts": [
+    "302",
+    "280",
+    "279A",
+    "279"
+   ],
+   "answer": "C",
+   "explanation": "It is chaired by the Union Finance Minister."
+  },
+  {
+   "topic": "Public Finance",
+   "text": "Which of the following is a direct tax?",
+   "opts": [
+    "Income tax",
+    "Excise duty",
+    "Goods and Services Tax",
+    "Customs duty"
+   ],
+   "answer": "A",
+   "explanation": "A direct tax is paid directly by the person on whom it is levied."
+  },
+  {
+   "topic": "Public Finance",
+   "text": "Consider the following statements: 1. Direct taxes are paid by the person on whom they are levied. 2. The Goods and Services Tax (GST) is an indirect tax. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "Both statements are correct."
+  },
+  {
+   "topic": "Planning and Policy",
+   "text": "NITI Aayog replaced the Planning Commission in:",
+   "opts": [
+    "2015",
+    "2019",
+    "1991",
+    "2005"
+   ],
+   "answer": "A",
+   "explanation": "NITI stands for National Institution for Transforming India."
+  },
+  {
+   "topic": "Planning and Policy",
+   "text": "Consider the following statements: 1. NITI Aayog replaced the Planning Commission. 2. The Prime Minister is the Chairperson of NITI Aayog. Which of the statements given above is/are correct?",
+   "opts": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "Both statements are correct."
+  },
+  {
+   "topic": "Planning and Policy",
+   "text": "The Second Five Year Plan (1956-61), based on the Mahalanobis model, stressed:",
+   "opts": [
+    "Agriculture alone",
+    "Heavy and basic industries",
+    "Export promotion",
+    "Services"
+   ],
+   "answer": "B",
+   "explanation": "The First Plan focused mainly on agriculture and irrigation."
+  },
+  {
+   "topic": "Planning and Policy",
+   "text": "The economic reforms of 1991 were introduced under Prime Minister:",
+   "opts": [
+    "Indira Gandhi",
+    "P. V. Narasimha Rao",
+    "V. P. Singh",
+    "Rajiv Gandhi"
+   ],
+   "answer": "B",
+   "explanation": "Dr Manmohan Singh was the Finance Minister. The reforms stressed liberalisation, privatisation and globalisation."
+  },
+  {
+   "topic": "Planning and Policy",
+   "text": "The Mahatma Gandhi National Rural Employment Guarantee Act (2005) guarantees at least how many days of wage employment per rural household in a year?",
+   "opts": [
+    "150 days",
+    "50 days",
+    "200 days",
+    "100 days"
+   ],
+   "answer": "D",
+   "explanation": "The work is unskilled manual work, given on demand."
+  },
+  {
+   "topic": "Agriculture Economy",
+   "text": "The Minimum Support Price (MSP) for crops is announced by the:",
+   "opts": [
+    "Food Corporation of India",
+    "Reserve Bank of India",
+    "Government of India",
+    "NABARD"
+   ],
+   "answer": "C",
+   "explanation": "The Commission for Agricultural Costs and Prices (CACP) recommends the MSP."
+  },
+  {
+   "topic": "Agriculture Economy",
+   "text": "The Public Distribution System (PDS) in India mainly provides:",
+   "opts": [
+    "Loans to farmers",
+    "Insurance for crops",
+    "Foreign exchange to traders",
+    "Food grains and other essentials at subsidised prices"
+   ],
+   "answer": "D",
+   "explanation": "It works through fair price shops."
+  },
+  {
+   "topic": "Financial Inclusion",
+   "text": "The Pradhan Mantri Jan Dhan Yojana, launched in 2014, aims at:",
+   "opts": [
+    "Waiving farm loans",
+    "Financial inclusion through bank accounts for all households",
+    "Free electricity for villages",
+    "Free housing for all"
+   ],
+   "answer": "B",
+   "explanation": "It also provides a RuPay debit card and accident insurance cover."
+  },
+  {
+   "topic": "Financial Inclusion",
+   "text": "The Unified Payments Interface (UPI) was developed by the:",
+   "opts": [
+    "National Payments Corporation of India (NPCI)",
+    "State Bank of India",
+    "Securities and Exchange Board of India",
+    "Reserve Bank of India"
+   ],
+   "answer": "A",
+   "explanation": "UPI allows instant bank-to-bank payments through a mobile phone."
+  },
+  {
+   "topic": "International Economy",
+   "text": "The International Monetary Fund and the World Bank were conceived at the:",
+   "opts": [
+    "Versailles Conference (1919)",
+    "Bretton Woods Conference (1944)",
+    "Yalta Conference (1945)",
+    "Marrakesh Meeting (1994)"
+   ],
+   "answer": "B",
+   "explanation": "The Bretton Woods system set up institutions for international economic cooperation after the Second World War."
+  },
+  {
+   "topic": "International Economy",
+   "text": "The World Trade Organization (WTO) replaced the:",
+   "opts": [
+    "General Agreement on Tariffs and Trade (GATT)",
+    "World Bank",
+    "International Monetary Fund",
+    "United Nations Conference on Trade and Development"
+   ],
+   "answer": "A",
+   "explanation": "The WTO came into being on 1 January 1995."
+  },
+  {
+   "topic": "International Economy",
+   "text": "The difference between the value of a country's exports and imports of goods is called the:",
+   "opts": [
+    "Balance of trade",
+    "Capital account balance",
+    "Fiscal deficit",
+    "Revenue deficit"
+   ],
+   "answer": "A",
+   "explanation": "A surplus means exports exceed imports; a deficit means imports exceed exports."
+  },
+  {
+   "topic": "International Economy",
+   "text": "Foreign Direct Investment (FDI) differs from portfolio investment because FDI usually involves:",
+   "opts": [
+    "Only investment by Indians abroad",
+    "Only short-term trading of shares",
+    "Only the purchase of government bonds",
+    "A lasting interest and a significant say in the running of a business"
+   ],
+   "answer": "D",
+   "explanation": "Portfolio investment is mainly in shares and bonds without control."
+  },
+  {
+   "topic": "International Economy",
+   "text": "The headquarters of the World Bank is in:",
+   "opts": [
+    "Paris",
+    "Geneva",
+    "New York",
+    "Washington, D.C."
+   ],
+   "answer": "D",
+   "explanation": "The WTO is headquartered in Geneva."
+  },
+  {
+   "topic": "International Economy",
+   "text": "The New Development Bank set up by the BRICS countries is headquartered in:",
+   "opts": [
+    "New Delhi",
+    "Shanghai",
+    "Beijing",
+    "Johannesburg"
+   ],
+   "answer": "B",
+   "explanation": "It funds infrastructure and sustainable development projects."
+  },
+  {
+   "topic": "Money",
+   "text": "Which of the following is a function of money?",
+   "opts": [
+    "Printing notes",
+    "Collecting taxes",
+    "Medium of exchange",
+    "Regulating inflation"
+   ],
+   "answer": "C",
+   "explanation": "Money works as a medium of exchange, a unit of account and a store of value."
+  }
+ ]
+}
