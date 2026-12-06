@@ -26,31 +26,37 @@ Sankalp is a comprehensive study planning, practice, and AI evaluation platform 
    AUTH_SECRET=sankalp_secure_auth_secret_2025
    DB_FILE=sankalp.db
    PORT=4000
-   CHATBOT_URL=https://sankalp-ai-jade.vercel.app/api/chat
+   CHATBOT_URL=https://dispatch-backend-b38q.onrender.com/api/chat
    ```
-4. Run tests or start the server:
+4. Start the server:
    ```bash
-   npm test
    npm start
    ```
 
-### 2. Mobile App Setup
+### 2. Ngrok Setup (For Physical Devices / Expo Go)
+To expose your local backend publicly via ngrok:
+1. Run ngrok on port 4000:
+   ```bash
+   ngrok http 4000
+   ```
+2. Copy the generated HTTPS Forwarding URL (e.g., `https://transport-flatworm-strode.ngrok-free.dev`).
+3. Update `mobile/config.js` with your ngrok URL:
+   ```js
+   export default 'https://transport-flatworm-strode.ngrok-free.dev/api';
+   ```
+
+### 3. Mobile App Setup
 1. Navigate to the mobile directory:
    ```bash
    cd mobile
    ```
-   *(Note: The project is configured for Expo SDK 58 with React Native 19+).*
 2. Install dependencies:
    ```bash
    npm install
    ```
-3. Configure your local backend IP in `mobile/config.js`:
-   ```js
-   export default 'http://<YOUR_PC_IP>:4000/api';
-   ```
-4. Start Expo:
+3. Start Expo with cache cleared:
    ```bash
-   npx expo start --clear
+   npx expo start -c
    ```
 
 ---

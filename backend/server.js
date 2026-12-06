@@ -1,4 +1,4 @@
-require('dotenv').config();
+require('dotenv').config({ path: require('path').join(__dirname, '.env') });
 const express=require('express'),cors=require('cors'),rate=require('express-rate-limit'),bcrypt=require('bcryptjs'),jwt=require('jsonwebtoken'),{DatabaseSync}=require('node:sqlite');
 const SECRET=process.env.AUTH_SECRET;
 if(!SECRET){console.error('Set AUTH_SECRET in backend/.env');process.exit(1)}

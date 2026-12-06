@@ -1,2 +1,2 @@
-// Put your computer's Wi-Fi IP here (see README). Phone and PC must be on the same Wi-Fi.
-export default 'http://10.139.132.168:4000/api';
+// Ngrok tunnel URL for Sankalp backend
+export default 'https://transport-flatworm-strode.ngrok-free.dev/api';
